@@ -1,6 +1,6 @@
 = Project Title =
 
-<h2 style="text-align:center"> POLARBER-PAHIRAM: A Web Based Lending System for Asia Pacific College  </h2>
+<h2 style="text-align:center"> TJAV Project Inquiry and Quotation System   </h2>
 
 = Project Members =
 
@@ -23,8 +23,8 @@
 		<td bgcolor="lightblue"><p style="text-align:center;">EMAIL</p></td>
 	</tr>
 	<tr>
-		<td><p style="text-align:center;">Sir Jayvee Cabardo</p></td>
-		<td><p style="text-align:center;">jayveec@apc.edu.ph</p></td>
+		<td><p style="text-align:center;">Sir Jose Eugenio L. Quesada</p></td>
+		<td><p style="text-align:center;">jlquesada@student.apc.edu.ph</p></td>
 	</tr>
 </table>
 == Project Team ==
@@ -36,22 +36,30 @@
 		<td bgcolor="lightblue"><p style="text-align:center;">EMAIL</p></td>
 	</tr>
 	<tr>
-		<td><p style="text-align:center;">Jonathan Joseph Archog</p></td>
+		<td><p style="text-align:center;">Kathryn Ann Icuspit</p></td>
 		<td><p style="text-align:center;">Project Manager</p></td>
-		<td><p style="text-align:center;">jbarchog@student.apc.edu.ph</p></td>
+		<td><p style="text-align:center;">kbicuspit@student.apc.edu.ph</p></td>
 	</tr>
 	<tr>
-		<td><p style="text-align:center;">John Christian Berbon</p></td>
-		<td><p style="text-align:center;">Project Head Programmer</p></td>
-		<td><p style="text-align:center;">jbberbon@student.apc.edu.ph</p></td>
+		<td><p style="text-align:center;">Romain Gerard Sumalde</p></td>
+		<td><p style="text-align:center;">Developer</p></td>
+		<td><p style="text-align:center;">rcsumalde@student.apc.edu.ph</p></td>
 	</tr>
 	<tr>
-		<td><p style="text-align:center;">Ashley Joy Pojol</p></td>
-		<td><p style="text-align:center;">Project Head Documentation</p></td>
-		<td><p style="text-align:center;">acpojol@student.apc.edu.ph</p></td>
+		<td><p style="text-align:center;">Lerrlyn Neverio</p></td>
+		<td><p style="text-align:center;">Developer</p></td>
+		<td><p style="text-align:center;">@student.apc.edu.ph</p></td>
 	</tr>
-
-
+        <tr>
+		<td><p style="text-align:center;">John Rey Nazareno</p></td>
+		<td><p style="text-align:center;">Document Specialist</p></td>
+		<td><p style="text-align:center;">jmnazareno@student.apc.edu.ph</p></td>
+	</tr>
+        <tr>
+		<td><p style="text-align:center;">Danni Raphael Morta</p></td>
+		<td><p style="text-align:center;">Quality Assurance Tester</p></td>
+		<td><p style="text-align:center;">@student.apc.edu.ph</p></td>
+	</tr>
 </table>
 
 
