@@ -1325,14 +1325,26 @@ Yearly Cost = ₱31,566.36<br>
 
 = 𝟔. 𝐒𝐂𝐇𝐄𝐃𝐔𝐋𝐄 𝐌𝐀𝐍𝐀𝐆𝐄𝐌𝐄𝐍𝐓 𝐏𝐋𝐀𝐍 = 
 == Introduction == 
-The PAHIRAM project, a Web-Based Lending System for Asia Pacific College, is a strategic endeavor aiming to establish a centralized lending system for key offices like the Information Technology Resource Office, Building Management Office, and Engineering and Science Laboratory Office. The project's core objectives involve streamlining the borrowing processes across these offices, simplifying the borrowing procedures, and enhancing penalty enforcement. <br>
-Effective schedule management is crucial in project management, ensuring timely and budget-compliant project delivery. A meticulously crafted schedule serves as a guiding roadmap for the project team, facilitating resource allocation and task prioritization. <br>
-This Schedule Management Plan for the PAHIRAM project delineates the strategy for overseeing the project schedule, encompassing aspects like schedule control, change management, threshold delineation, and scope adjustments. It serves as a foundational document, providing a structured framework for the project team to adhere to throughout the schedule management process. <br>
+In the field of construction and electrical engineering services the efficient management of schedules is not just an advantage but a necessary foundation. TJAV Company, an established player in this sector, understands the importance of managing schedules to navigate operational complexities and promote growth. Introducing "TJAV Project Inquiry and Quotation System" marks a step for the company as it aims to address challenges and strengthen its market position. <br>
+This schedule management strategy is at the core of TJAVs project providing a plan for coordinating activities with accuracy and skill. By outlining processes for schedule creation, resource allocation and risk management this strategy seeks to pave the way for project success. Through following these approaches TJAV aims not to overcome obstacles but also to seize opportunities for innovation and growth in construction and electrical engineering services.  <br>
+As TJAV embraces schedule management principles it envisions improved service delivery, streamlined operations and consistent excellence. With "TJAV Project Inquiry and Quotation System" leading the way the company is ready to set industry benchmarks enhance client satisfaction levels and establish itself as a leader, in construction and electrical engineering services.  <br>
 
 == Schedule Management Approach == 
-The schedule management approach outlines the framework for creating and managing the project schedule for the project PAHIRAM: A Web-Based Lending System for Asia Pacific College. The approach includes the scheduling tool (Jira and Open Project), Schedule Milestone/Epic, and schedule development roles and responsibilities. <br>
-The schedule management strategy for this project will employ OpenProject and Jira as the scheduling tools. These platforms offer a wide array of features, including Work Breakdown Structure (WBS) for task breakdown, Gantt charts for visualizing schedules, task dependencies for logical sequencing, resource allocation and tracking, milestone tracking, baseline creation for monitoring deviations, collaborative communication, and reporting capabilities. Utilizing OpenProject enables the project team to effectively plan, track, and oversee the project schedule, ensuring timely task completion, identifying critical path activities, and fostering collaboration among team members. 
-<br> 
+he schedule management strategy for "TJAV Project Inquiry and Quotation System" involves a thorough structure intended to efficiently establish and oversee the project schedule. This approach provides a clear overview of the scheduling tool/format, schedule milestones, and the important roles and duties necessary for the formulation and maintenance of the project schedule.  <br>
+
+<b> Scheduling Tool/Format </b> <br>
+
+TJAV will utilize a blend of OpenProject and Jira for the scheduling tool. These platforms provide comprehensive features specifically designed for project management requirements, such as job decomposition, visualization of Gantt charts, task interdependencies, allocation of resources, monitoring of milestones, development of baselines, collaborative communication, and reporting capabilities. By utilizing OpenProject and Jira, a systematic and unified method for managing schedules is achieved, which greatly aids in efficient planning, monitoring, and communication for the whole project duration. <br> 
+
+<b> Schedule Milestones </b> <br>
+
+The schedule milestones for "TJAV Project Inquiry and Quotation System" will be determined by identifying the important project deliverables and critical path activities. These milestones function as checkpoints to measure progress, highlight possible obstacles, and guarantee compliance with the project timeline. Some examples of important points in a timetable are project initiation, gathering requirements, developing the system, testing, implementing, and delivering the project. Every significant stage will come with precise requirements for fulfillment, offering distinct standards for evaluating advancement and achievement. <br>
+
+<b> Schedule Development Roles and Responsibilities </b> <br>
+
+Creating a schedule relies on the efforts and clearly defined roles of the project team. The specific positions and their respective duties play a role, in shaping and managing the project timeline.
+
+<li>The project manager oversees the creation and upkeep of the project schedule working closely with team members, stakeholders and other relevant parties to align project goals, timelines and resource constraints. </li>
 
 === Roles and Responsibilties ===
 The efficacy of the project schedule hinges on collaborative efforts and effective communication within the project team. The responsibilities for schedule development are distributed among several key roles: 
