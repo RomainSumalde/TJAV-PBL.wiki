@@ -297,7 +297,31 @@ he project’s business objectives are the following: <br>
 <li> Reduction of turnaround time for inquiries and quotations by 30% within the first year. </li>
 <li> Demonstrable decrease in manual effort and error rates in managing inquiries and quotations.  </li>
 </ul>
+<li> Customer Engagement and Market Presence:  </li>
+<ul>
+<li> Increase in new customer inquiries of 30% within the first year.  </li>
+<li> Successful conversion of 20% of new inquiries into clients within the first year.   </li>
+</ul>
+<li> Data Management:  </li>
+<ul>
+<li> Full implementation of a centralized database management system with no data redundancy.  </li>
+<li> Improvement of data retrieval speed by 25%, leading to more efficient operations.    </li>
+</ul>
 </ol>
+
+=== Requirements ===
+<ol>
+<li> System Testing: The solution must undergo comprehensive testing prior to deployment to ensure reliability, security, and functionality. </li>
+<li> Operational Continuity: The implementation of the solution must occur without disruption to TJAV Company's ongoing operations and business activities. </li>
+<li> Data Security and Privacy: Implement robust security measures to protect sensitive customer and company data. Ensure compliance with relevant data protection regulations and industry standards. </li>
+<li> Integration with Existing Systems: The new system must seamlessly integrate with TJAV's existing IT infrastructure and software applications. Ensure compatibility and smooth data flow between systems. </li>
+<li> Performance Metrics and Reporting: Include capabilities for tracking and reporting key performance metrics. Provide real-time insights into inquiry handling, quotation generation, and overall system performance to support decision-making. </li>
+</ol>
+<br>
+Additional requirements may be identified and added to the list with the approval of the project sponsor or stakeholders as the project progresses. 
+
+=== Constraints ===
+
 
 
 == Executive Summary ==
