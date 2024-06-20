@@ -1791,9 +1791,9 @@ Maintaining a comprehensive risk register is essential for identifying and track
 <table border="1" width="70%" align="center">
 	<tr>
 		<td bgcolor="lightblue"><p style="text-align:center;">Risk ID </p></td>
-    <td bgcolor="lightblue"><p style="text-align:center;">Risk</p></td>
-    <td bgcolor="lightblue"><p style="text-align:center;">Rank</p></td>
+    <td bgcolor="lightblue"><p style="text-align:center;">Risk Rank</p></td>
     <td bgcolor="lightblue"><p style="text-align:center;">Description   </p></td>
+    <td bgcolor="lightblue"><p style="text-align:center;">Category </p></td>
     <td bgcolor="lightblue"><p style="text-align:center;">Owner    </p></td>
     <td bgcolor="lightblue"><p style="text-align:center;">Probability    </p></td>
     <td bgcolor="lightblue"><p style="text-align:center;">Impact     </p></td>
