@@ -435,8 +435,8 @@ The following table contains a summary budget based on the planned cost componen
  <td><p style="text-align:center;">Php10,000</p></td>
 </tr>
 <tr>
- <td><p style="text-align:center;"><Strong> Total  </Strong></p></td>
- <td><p style="text-align:center;"><Strong>Php10,000</Strong></p></td>
+ <td><p style="text-align:center;"> Total  </p></td>
+ <td><p style="text-align:center;">Php125,000</p></td>
 </tr>
 </table>
 
@@ -545,7 +545,7 @@ The scope management technique for "TJAV Project Inquiry and Quotation System" e
 </li> 
 </ul><br>
 
-== Summary Milestone Schedule ==
+== 3.5 Summary Milestone Schedule ==  
 The project Summary Milestone Schedule is presented below. As requirements are more clearly defined this schedule may be modified. Any changes will be communicated through project status meetings by the project manager. 
 <br>
 <table border="1" width="70%" align="center">
@@ -553,46 +553,498 @@ The project Summary Milestone Schedule is presented below. As requirements are m
   <td colspan="2" bgcolor="lightblue" align="center"><p style="text-align:center;">Summary Milestone Schedule</p></td>
  </tr>
  <tr>
-  <td><p style="text-align:center;">Project Milestone</p></td>
-  <td><p style="text-align:center;">Target Dates</p></td>
+  <td><p style="text-align:center;"><strong>Project Milestone</strong></p></td>
+  <td><p style="text-align:center;"><strong>Target Date</strong></p></td>
+  <td><p style="text-align:center;"><strong>Finish Date</strong></p></td>
  </tr>
 <tr>
- <td><p style="text-align:center;"><strong>Project Initiation</strong></p></td>
- <td><p style="text-align:center;">March 2023</p></td>
-</tr>
-<tr>
- <td><p style="text-align:center;"><strong>Project Design</strong></p></td>
+ <td><p style="text-align:center;"><li>Project Initiation</li></p></td>
+ <td><p style="text-align:center;">May 2023</p></td>
  <td><p style="text-align:center;">June 2023</p></td>
 </tr>
 <tr>
- <td><p style="text-align:center;"><strong>Project Prototype Building</strong></p></td>
- <td><p style="text-align:center;">September 2023</p></td>
+ <td><p style="text-align:center;"><li>Project Planning</li></p></td>
+ <td><p style="text-align:center;">August 2023</p></td>
+ <td><p style="text-align:center;">November 2023</p></td>
 </tr>
-<tr>
- <td><p style="text-align:center;"><strong>Project Testing</strong></p></td>
+</tr>
+ <td><p style="text-align:center;"><li>Project Execution</li></p></td>
+ <td><p style="text-align:center;">November 2023</p></td>
+ <td><p style="text-align:center;">February 2024</p></td>
+</tr>
+</tr>
+ <td><p style="text-align:center;"><li>Project Monitoring and Control</li></p></td>
  <td><p style="text-align:center;">March 2024</p></td>
-</tr>
-<tr>
- <td><p style="text-align:center;"><strong>Project Implementation</strong></p></td>
- <td><p style="text-align:center;">March 2024</p></td>
-</tr>
-<tr>
- <td><p style="text-align:center;"><strong>Project Validation</strong></p></td>
  <td><p style="text-align:center;">May 2024</p></td>
 </tr>
-<tr>
- <td><p style="text-align:center;"><strong>Project Documentation</strong></p></td>
- <td><p style="text-align:center;">May 2024</p></td>
 </tr>
-<tr>
- <td><p style="text-align:center;"><strong>Project Complete</strong></p></td>
+ <td><p style="text-align:center;"><li>Project Closeout</li></p></td>
  <td><p style="text-align:center;">June 2024</p></td>
+ <td><p style="text-align:center;">August 2024</p></td>
 </tr>
-<tr>
- <td><p style="text-align:center;"><strong>Project Management</strong></p></td>
- <td><p style="text-align:center;">June 2024</p></td>
+</tr>
+ <td><p style="text-align:center;"><li>Project Closeout</li></p></td>
+ <td><p style="text-align:center;">August 2024</p></td>
 </tr>
 </table>
+
+== 3.6 Budget Summary == 
+The following table contains a summary budget based on the planned cost components and estimated costs required for successful completion of the project. <br>
+<table border="1" width="70%" align="center">
+ <tr>
+  <td colspan="2" bgcolor="lightblue" align="center"><p style="text-align:center;">Summary Budget – List component project costs   </p></td>
+ </tr>
+ <tr>
+  <td><p style="text-align:center;"><strong> Project Component</strong></p></td>
+  <td><p style="text-align:center;"><strong> Component Cost </strong></p></td>
+ </tr>
+<tr>
+ <td><p style="text-align:center;"><li> Personnel Resources (Computers/Laptops)</li></p></td>
+ <td><p style="text-align:center;">Php50,000</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"><li> Hardware </li></p></td>
+ <td><p style="text-align:center;">Php15,000</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"><li> Software and Licensing (Hosting, Security License, Cloud)  </li></p></td>
+ <td><p style="text-align:center;">Php50,000</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"><li> Additional Requirements  </li></p></td>
+ <td><p style="text-align:center;">Php10,000</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"><Strong> Total  </Strong></p></td>
+ <td><p style="text-align:center;"><Strong>Php125,000</Strong></p></td>
+</tr>
+</table>
+
+== 3.7 Project Approval Requirements ==
+For the TJAV Project Inquiry and Quotation System, successful completion will be defined by the following criteria: <br>
+
+<li> Deployment of Fully Tested Solution: The project will be deemed successful upon the successful deployment of the fully tested inquiry and quotation system across TJAV Company's operations. </li>
+<li> Adherence to Time and Cost Constraints: The project must be completed within the designated timeframe and budget specified in this charter. Any deviations from the agreed-upon schedule or budget must be justified and approved by the project sponsor. </li>
+<li> Completion of Technical Documentation: All necessary technical documentation related to the inquiry and quotation system, including user manuals, system architecture diagrams, and operational procedures, must be completed and distributed to relevant stakeholders. </li>
+<li> Recommendation List for Future Considerations: A comprehensive list of recommendations for future security considerations and system enhancements must be provided to address potential evolving threats and ensure the long-term effectiveness of the solution. </li> <br>
+
+The Project Sponsor, Mr. Timothy James Valmonte, will be responsible for evaluating the project's success based on the above criteria and authorizing the completion of the project. Upon approval from the Project Sponsor, the TJAV Project Inquiry and Quotation System will be considered successfully completed and ready for operational use. Meanwhile, Ms. Kathryn Ann Icuspit is appointed as the Project Manager for the duration of the TJAV Project Inquiry and Quotation System. Ms. Icuspit's primary responsibility is to oversee all project tasks, scheduling, and communication concerning the project. 
+
+= 4. Project Management Approach =
+The project management approach for the TJAV Project Inquiry and Quotation System (TJAV PIQS) will involve close collaboration and oversight by the project's key stakeholders to ensure successful implementation. The development team will consist of a project manager, product owner, development team, documentation team, and deployment team. <br>
+The project manager will coordinate all activities, ensuring alignment with the stakeholder's vision and requirements. They will oversee the distribution of tasks and grant necessary permissions for project alterations as approved by both the project manager and the stakeholder. The project manager will maintain constant communication with all team members, providing guidance and ensuring that each project deliverable is met on time and within budget. <br>
+The product owner will work closely with the stakeholder to define and prioritize project requirements, ensuring that the development team is focused on delivering features that provide maximum value. Regular progress reviews and sprint planning sessions will be conducted to ensure that the project remains on track and any issues are addressed promptly. <br>
+
+= 5. Project Technical Approach =
+The technical approach for the TJAV PIQS project will be guided by the requirements, objectives, and constraints identified during the Planning phase. The development team will adopt a structured Agile-Scrum methodology, which offers the flexibility to adapt to changing requirements and ensures that the solution is tailor-fit to meet the stakeholder's needs. <br>
+The Agile-Scrum methodology will involve iterative development cycles, known as sprints, allowing the team to deliver incremental improvements and receive continuous feedback from the stakeholders. This approach will facilitate timely adjustments and ensure that the final product aligns closely with the business objectives and user requirements. <br>
+
+= 6. Project Management Plans =
+== 6.1 Stakeholders Management Strategy Plan ==
+=== 6.1.1 Introduction ===
+Effective stakeholder management is crucial for the success of Project Toryo with Client TJAV. This strategy aims to identify, engage, and manage stakeholders, ensuring their needs and expectations are addressed throughout the project lifecycle. By proactively managing stakeholders, we seek to gain their support and minimize any potential conflicts or obstacles. 
+
+=== 6.1.2 Identify Stakeholders ===
+<strong>Employees</strong><br>
+<li> Timothy James Valmonte: Proprietor/Owner </li>
+<li>Ann Kristelle Valmonte: Sales Head  </li>
+<li>James Salomon: Operations Manager  </li>
+<li>Ritchelle Salomon: Billing and Collection Officer  </li>
+<li>Mary Ann Icuspit: Consultant  </li> <br>
+
+<strong>Customers</strong><br>
+<li>Figaro Coffee and Systems Inc.  </li>
+<li>Solgen Inc.  </li>
+<li>G-drive Solutions Inc.  </li>
+<li>Fort Clan Construction Development  </li>
+
+=== 6.1.3 Key Stakeholders ===
+<li> Timothy James Valmonte (Proprietor/Owner): As the owner of the business, Timothy holds significant influence over project decisions and resources. His approval and support are critical for the project's success.  </li>
+<li> Ann Kristelle Valmonte (Sales Head): Ann plays a key role in maintaining client relationships and understanding customer needs. Her input is valuable for aligning project outcomes with client expectations.  </li>
+<li> James Salomon (Operations Manager): James oversees project operations and resource allocation. His involvement ensures the project stays on track and resources are utilized effectively.  </li>
+<li> Ritchelle Salomon (Billing and Collection Officer): Ritchelle handles financial matters related to the project, including invoicing and payment collection. Her cooperation is essential for the timely processing of project finances.  </li>
+<li> Mary Ann Icuspit (Consultant): Mary Ann provides expert guidance and advice on project-related matters. Her insights contribute to informed decision-making and project success.  </li>
+<li> Customers (Figaro Coffee and Systems Inc., Solgen Inc., G-drive Solutions Inc., Fort Clan Construction Development): The satisfaction and feedback of these customers are paramount for the project's reputation and future business opportunities.  </li>
+
+=== 6.1.4	Stakeholder Analysis ===
+<strong> Categorization: </strong> Stakeholders will be categorized based on their level of influence, interest, and impact on the project. This helps prioritize communication and engagement efforts.  <br>
+<strong> Stakeholder Mapping: </stong> Visual representation of stakeholders' relationships and interests to understand their dynamics and potential areas of collaboration or conflict.  <br>
+<strong> Tools and Techniques:</strong> Utilization of tools such as the Power/Interest Grid and Stakeholder Salience Model to assess stakeholders' importance and tailor engagement strategies accordingly.<br>
+By systematically analyzing and engaging stakeholders, we ensure their needs are addressed, expectations are managed, and potential risks are mitigated, ultimately contributing to the success of Project Toryo with Client Tjav.  
+
+== 6.2 Scope Management Plan ==
+
+=== 6.2.1 Introduction ===
+The TJAV Company is presently encountering difficulties regarding data inconsistencies, inefficiencies in manual project quote procedures, and a deficiency in central management for customer and staff relations. In order to resolve these concerns, the company is initiating the creation and execution of "TJAV Project Inquiry and Quotation System." The primary objective of this new system is to optimize service delivery by enhancing client accessibility, streamlining project quoting procedures through automation, and facilitating seamless data management integration throughout the firm. The success of this project depends on the efficient management of its scope, which includes the tasks of clearly defining, regulating, and monitoring the project's scope.  <br>
+This document presents the methodology for managing the scope of "TJAV Project Inquiry and Quotation System." The process commences with the establishment of the project's scope, which involves specifying the objectives, deliverables, and limitations. This part offers a comprehensive comprehension of the project's objectives and the limitations within which it will function. Subsequently, the document outlines the approach for managing the scope, which involves creating a definitive scope baseline and enforcing a change control procedure to handle any deviations from the initial plan. Finally, the method of overseeing the project's scope is examined, with an emphasis on evaluating progress in relation to the established scope baseline and making appropriate modifications to ensure adherence to the plan.  
+
+=== 6.2.2 Scope Management Approach ===
+The scope management technique for "TJAV Project Inquiry and Quotation System" employs a methodical and organized process to ensure the project's goals are achieved with maximum efficiency and effectiveness. The subsequent summary delineates the approach for managing each facet of scope management:  <br>
+<li> The Project Manager, Kathryn Ann Icuspit, will have the main authority and responsibility for managing the scope of the project, working closely with the project sponsor, Engr. Timothy James Valmonte. Collectively, they will guarantee that every element of the project's extent is unambiguously delineated, regulated, and supervised throughout the duration of the project.  </li>
+<li> The project's scope will be defined by developing a precise Scope Statement and a complete Statement of Work (SOW). The documents will explicitly outline the project's deliverables, objectives, and requirements. The project sponsor will evaluate and approve both the Scope Statement and SOW to verify they are in line with the project goals.  </li>
+<li> The project's scope will be assessed and validated through the utilization of work performance measurements and regular assessments of the project's advancement in relation to the established scope baseline. This procedure will facilitate the detection of any divergences from the initial plan and enable prompt corrective measures to be taken through the defined scope change process.  </li>
+<li> The project scope will be managed through a formal scope change process for any proposed modifications. The Project Manager will initiate a scope change request, which will then undergo evaluation and authorization by the project sponsor. Every modification will undergo thorough assessment to guarantee its alignment with the project's objectives and to prevent any negative impact on the project's timeline or resources.  </li>
+<li> The project sponsor will evaluate, accept, and approve the final project deliverables. The Project Manager will have the responsibility of ensuring that all project requirements have been fulfilled and that the deliverables are fully completed and satisfactory. The project will be deemed effectively concluded upon the approval of all deliverables without any additional comments or adjustments being necessary.  </li>
+
+=== 6.2.3 Roles and Responsibilities ===
+<strong>Project Manager </strong>
+<ul>
+<li><strong> Role:</strong> Oversees the implementation of "TJAV Project Inquiry and Quotation System" project.  </li>
+<li><strong>Responsibilities: </strong>
+  <ul>
+    <li> Develops and implements the Scope Management Plan in collaboration with the project team.  </li>
+    <li> Ensures that the project scope aligns with the objectives outlined in the project proposal.  </li>
+    <li> Coordinates with stakeholders to gather requirements and define project scope.  </li>
+    <li> Monitors scope changes and assesses their impact on project objectives, schedule, and budget.  </li>
+  </ul>
+</li>
+</ul> <br>
+
+<strong>Project Team </strong><br>
+&nbsp;<strong> Business Analyst </strong><br>
+<ul>
+<li><strong> Role:</strong> Facilitates requirements gathering and ensures that business needs are accurately captured and translated into the project scope.  </li>
+<li><strong> Responsibilities: </strong>
+  <ul>
+    <li> Works with stakeholders to define and document project requirements.   </li>
+    <li> Develops and maintains the Scope Statement and SOW.   </li>
+    <li> Assists in the validation of project deliverables against requirements.   </li>
+  </ul>
+</li>
+</ul>
+&nbsp;<strong> Front End Developer </strong><br>
+<ul>
+<li><strong> Role:</strong> Designs and implements the user interface of the "TJAV Project Inquiry and Quotation System."  </li>
+<li><strong> Responsibilities: </strong>
+  <ul>
+    <li> Collaborates with the project team to define UI/UX requirements.    </li>
+    <li> Develops the front end of the system according to the defined scope.   </li>
+    <li> Ensures the user interface is user-friendly and meets quality standards.   </li>
+  </ul>
+</li> 
+</ul><br>
+&nbsp;<strong> Back-end Developer Head </strong><br>
+<ul>
+<li><strong> Role:</strong> Leads the development of the back-end infrastructure for the system.  </li>
+<li><strong> Responsibilities: </strong>
+  <ul>
+    <li> Oversees the design and implementation of the system's backend architecture.    </li>
+    <li> Coordinates with the backend development team to ensure alignment with the project scope.    </li>
+    <li> Manages integration with the existing IT infrastructure.    </li>
+  </ul>
+</li>
+</ul>
+&nbsp;<strong> Back End Developer </strong><br>
+<ul>
+<li><strong> Role:</strong> Implements the back-end functionalities of the system.  </li>
+<li><strong> Responsibilities: </strong>
+  <ul>
+    <li> Develops server-side logic and database management according to the project requirements.     </li>
+    <li> Ensures data security and integrity within the system.    </li>
+    <li> Assists in troubleshooting and optimizing back-end performance.     </li>
+  </ul>
+</li>
+</ul>
+&nbsp;<strong> Documentation Specialist  </strong><br>
+<ul>
+<li><strong> Role:</strong> Manages project documentation and ensures that all project activities are accurately recorded.   </li>
+<li><strong> Responsibilities: </strong>
+  <ul>
+    <li> Maintains comprehensive documentation of the project scope, changes, and deliverables.     </li>
+    <li> Provides support in creating user manuals and training materials.     </li>
+    <li> Ensures that all documentation is up-to-date and accessible to the project team.      </li>
+  </ul>
+</li>
+</ul>
+&nbsp;<strong> QA Tester   </strong><br>
+<ul>
+<li><strong> Role:</strong> Ensures the quality and functionality of the "TJAV Project Inquiry and Quotation System" through rigorous testing.    </li>
+<li><strong> Responsibilities: </strong>
+  <ul>
+    <li> Develops and executes test plans and test cases.      </li>
+    <li> dentifies and reports defects and ensures they are resolved.      </li>
+    <li> Validates that the system meets all specified requirements and quality standards.    </li>
+  </ul>
+</li>
+</ul> <br>
+
+<strong> Stakeholders </strong>
+<ul>
+<li><strong> Role:</strong> Provide input and feedback on the project scope and deliverables.   </li>
+<li><strong>Responsibilities: </strong>
+  <ul>
+    <li> Review and approve the Scope Management Plan.   </li>
+    <li> Participate in scope definition activities to ensure that the system meets their needs.    </li>
+    <li> Provide feedback during system testing and validation phases.    </li>
+    <li> Approve final deliverables based on alignment with agreed-upon scope and requirements.   </li>
+  </ul>
+</li>
+</ul>
+
+
+
+=== 6.2.4 Scope Definition ===
+The TJAV Project Inquiry and Quotation System is designed to cater exclusively to TJAV employees and their clients, focusing on automating the process of managing project inquiries and generating quotations. The system ensures security and restricted access, guaranteeing that only authorized TJAV personnel can perform administrative actions, while customers can interact with the system through a dedicated portal.
+
+=== 6.2.5 Project Scope Statement ===
+<strong> Project Scope Description:  </strong>
+The TJAV Project Inquiry and Quotation System aims to streamline and automate the process of managing project inquiries and generating quotations for TJAV employees and their clients. This includes features such as a customer inquiry portal, automated quotation generation, administrative dashboard, communication module, document management, and reporting and analytics.  <br>
+
+<strong> Project Acceptance Criteria:  </strong>
+<ul>
+<li>The system ensures secure management of project inquiries and quotations with access restricted to authorized personnel only.  </li>
+<li> Reduction in time taken to generate quotations to less than 24 hours.  </li>
+<li> 90% reduction in data inaccuracies and inconsistencies.  </li>
+<li> Comprehensive reporting and analytics feature to support decision-making.  </li>
+</ul><br>
+
+<strong> Project Deliverables:  </strong>
+<ol>
+<li> A fully functional Project Inquiry and Quotation System tailored for TJAV employees and clients.  </li>
+<li> Comprehensive documentation including user manuals and system administration guides.  </li>
+<li> Training sessions for TJAV employees on system usage and management.  </li>
+<li> Automated quotation generation and customization.  </li>
+<li> Administrative dashboard with tools for tracking and managing inquiries and quotations.  </li>
+<li> A support and maintenance plan for the system for at least six months post-deployment.  </li>
+</ol><br>
+
+<strong> Project Exclusions: </strong>
+<ul>
+<li> Development of mobile applications for the system.  </li>
+<li> Integration with external systems not specified in the initial requirements.   </li>
+<li> Real-time chat support for clients.  </li>
+<li> Advanced data analytics and predictive models for sales tracking.  </li>
+<li> Ongoing support and maintenance beyond the initial six months without a separate contract.  </li>
+</ul><br>
+
+<strong> Project Constraints </strong>
+<ul>
+<li> Limited budget and resources which may impact the scope of optional features.  </li>
+<li> The project must be completed within the allocated budget.     </li>
+<li> The project must be delivered within the six-month timeframe.    </li>
+<li> Compliance with relevant data protection laws and standards.    </li>
+</ul><br>
+
+<strong> Project Assumptions:   </strong>
+<ul>
+<li> All project requirements and specifications will be clearly communicated and agreed upon by all stakeholders.    </li>
+<li> Necessary resources and personnel will be available as scheduled.      </li>
+<li> There will be no significant changes to the project scope or objectives once development begins.     </li>
+<li> TJAV employees and clients will adhere to new system protocols for data entry and management    </li>
+</ul><br>
+
+=== 6.2.6 Work Breakdown Structure ===
+<table border="1" width="70%" align="center">
+ <tr>
+  <td><p style="text-align:center;"><strong> Level 1 </strong></p></td>
+  <td><p style="text-align:center;"><strong> Level 2 </strong></p></td>
+ </tr>
+<tr>
+ <td><p style="text-align:center;"> 1. Initiation</p></td>
+ <td><p style="text-align:center;"> 1.1 Stakeholder Analysis and Identification </p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;"> 1.2  Identify Pain Points</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;"> 1.3 Define Project Scope and Objectives</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;"> 1.4 Project Proposal Evaluation and Recommendations</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" >1.5 Approved Project Proposal</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;">2. Planning</p></td>
+ <td><p style="text-align:center;" > 2.1 Develop Use Cases</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 2.2 Develop Project Charter</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 2.3 Develop Scope Management Plan</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 2.4 Develop Change Management Plan</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 2.5 Develop Schedule Management Plan</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 2.6 Develop Quality Management Plan</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 2.7 Develop Risk Management Plan</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 2.8 Design System Architecture</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 2.9 Create Wireframes and UI Design</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 2.10 System Design Evaluation and Recommendation</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 2.11 Approved System Analysis and Design</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;">3. Execution</p></td>
+ <td><p style="text-align:center;" > 3.1 Set up Development Environment</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 3.2 Develop Website User Interface</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 3.3 Implement Project Inquiry Page</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 3.4 Implement Quotation Generation Module/p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 3.5 Implement Client Branding</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 3.6 Implement Customer-end Navigation</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 3.7 Conduct User Acceptance Testing</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 3.8 Project Evaluation and Recommendation </p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 3.9 Completed Use Cases</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;">4. Monitoring</p></td>
+ <td><p style="text-align:center;" > 4.1 Monitor Project Progress and Milestones</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 4.2 Monitor Risks and Issue Resolution</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 4.3 Perform System Testing and Quality Assurance</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 4.4 Gather and Analyze User Feedback</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 4.5 Passed Quality Assurance Tests</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;">5. Closeout</p></td>
+ <td><p style="text-align:center;" > 5.1 Finalize and Deliver Project Documentation</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 5.2 Obtain Formal Acceptance</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 5.3 Release Project Resources and Formally Close Project Contracts</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 5.4 Archive Project Files and Resources</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 5.5 Handover Project Deliverables to Project Sponsor</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 5.6 Conduct Post-Implementation Review</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 5.7 Close-out Meeting</p></td>
+</tr>
+<tr>
+ <td><p style="text-align:center;"></p></td>
+ <td><p style="text-align:center;" > 5.8 Project Released</p></td>
+</tr>
+</table>
+
+=== 6.2.7 Scope Verification ===
+To ensure that all deliverables of "TJAV's Project Quotation System" meet the defined scope and requirements as agreed upon in the scope baseline.  <br>
+
+<strong> User Acceptance Testing (UAT):  </strong>
+<ul>
+<li> User Acceptance Testing involves the participation of stakeholders and end-users (employees and key stakeholders of TJAV Company) to validate the system functionalities and ensure they meet operational needs.  </li>
+<li> This method is effective as it directly involves the end-users who will utilize the system, ensuring that all aspects of the project align with their expectations and requirements.  </li>
+</ul>
+
+<strong> Requirements Traceability Matrix (RTM):  </strong>
+<ul>
+<li> An RTM is a document that maps and tracks project requirements throughout the project lifecycle.  </li>
+<li> It ensures that each requirement defined in the scope is addressed and validated through appropriate testing protocols.  </li>
+<li> The RTM helps in maintaining traceability from initial requirements to final deliverables, ensuring completeness and alignment with project scope objectives.  </li>
+</ul>
+
+<strong> Change Control Process:  </strong>
+<ul>
+<li> The Change Control Process involves reviewing and assessing all requested changes or deviations from the project scope.  </li>
+<li> It evaluates the impact of changes on project objectives, deliverables, and scope boundaries.  </li>
+<li> This process ensures that any modifications are formally approved and documented to prevent scope creep and maintain project alignment with organizational goals.  </li>
+</ul>
+
+== 6.3 Cost Management Plan ==
+
+=== 6.3.1 Introduction ===
+Efficient cost management is imperative for the success of any project, and TJAV recognizes its significance in ensuring project viability and profitability. As TJAV embarks on various construction and electrical engineering endeavors, the Cost Management Plan plays a pivotal role in orchestrating financial control and accountability throughout the project lifecycle.  <br>
+This Cost Management Plan describes the methodologies and protocols that will govern cost management within TJAV projects. Within this plan, the delineation of roles and responsibilities for cost management underscores the importance of clear accountability in overseeing finances. Furthermore, establishing a structured hierarchy for approving budgetary changes provides a systematic approach to managing project expenses. Additionally, the framework for quantitatively assessing and reporting cost performance ensures transparency and accountability throughout the project's lifecycle.  <br>
+By adhering to these meticulously outlined guidelines, TJAV Company shall uphold project execution within specified budgetary constraints and adhere to set timelines. This commitment to effective cost management not only ensures stakeholder satisfaction but also fortifies TJAV's reputation for delivering excellence in construction and electrical engineering services. Ultimately, this approach fosters sustainable growth and success for the company.  
+
+=== 6.3.2 Cost Management Approach ===
+In the TJAV's Project Quotation and Inquiry System project, a comprehensive Cost Management Approach is imperative to ensure the efficient allocation and monitoring of financial resources. Given the absence of a dedicated Project Management Information System, we will integrate cost management into the Work Breakdown Structure (WBS) at a granular level. This approach aims to maintain control over project expenditures while minimizing administrative burden.  <br>
+At the lowest level of each WBS activity, designated as the third, fourth, or fifth level, we will establish Cost Accounts to track costs associated with major deliverables. Each Cost Account will be meticulously assigned a budget, aligning with project objectives and constraints. To oversee the financial aspects of each Cost Account, dedicated Cost Account Managers will be appointed. These managers will be responsible for ensuring budget adherence and optimizing costs throughout the project lifecycle.  <br>
+Continuous monitoring of cost performance will be ensured through regular reviews comparing actual expenditures to budgeted costs for each Cost Account. Any discrepancies identified will be promptly investigated, and corrective actions will be implemented to mitigate variances. Also, performance metrics like the Cost Performance Index (CPI) and Schedule Performance Index (SPI) will be used to gauge project progress and identify potential deviations from planned costs and timelines.  <br>
+To keep all stakeholders informed and involved, monthly reports summarizing cost performance, variances, and planned corrective actions will be generated and disseminated. These reports will serve as crucial tools for informed decision-making and proactive management of project finances.  <br>
+Proposed changes to project scope or budget will undergo rigorous review and approval procedures. The Project Manager and Project Sponsor will collaboratively assess the impact of proposed changes on project objectives, timelines, and budget. Any changes exceeding a predefined threshold of 10% of the total project budget will necessitate approval from the Project Sponsor before implementation, ensuring alignment with organizational goals and financial constraints. <br>
+By integrating cost management into the WBS structure and implementing robust monitoring mechanisms, the TJAV's Project Quotation and Inquiry System project will achieve its objectives within the approved budget, fostering stakeholder satisfaction and project success.  <br>
+
+=== 6.3.3 Measuring Project Costs ===
+
+
+
+
+
+
+
+
+
+
+
+
+
 == Project Description == 
 This section discusses a high-level description of POLARBER’s – PAHIRAM A Web Based Lending System for Asia Pacific College, its details as it progresses towards achieving its objectives, along with the criteria for measuring its success. 
 </br>
