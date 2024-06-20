@@ -376,26 +376,27 @@ The project Summary Milestone Schedule is presented below. As requirements are m
  <td><p style="text-align:center;">May 2023</p></td>
  <td><p style="text-align:center;">June 2023</p></td>
 </tr>
+<tr>
  <td><p style="text-align:center;"><li>Project Planning</li></p></td>
  <td><p style="text-align:center;">August 2023</p></td>
  <td><p style="text-align:center;">November 2023</p></td>
 </tr>
-</tr>
+<tr>
  <td><p style="text-align:center;"><li>Project Execution</li></p></td>
  <td><p style="text-align:center;">November 2023</p></td>
  <td><p style="text-align:center;">February 2024</p></td>
 </tr>
-</tr>
+<tr>
  <td><p style="text-align:center;"><li>Project Monitoring and Control</li></p></td>
  <td><p style="text-align:center;">March 2024</p></td>
  <td><p style="text-align:center;">May 2024</p></td>
 </tr>
-</tr>
+<tr>
  <td><p style="text-align:center;"><li>Project Closeout</li></p></td>
  <td><p style="text-align:center;">June 2024</p></td>
  <td><p style="text-align:center;">August 2024</p></td>
 </tr>
-</tr>
+<tr>
  <td><p style="text-align:center;"><li>Project Closeout</li></p></td>
  <td><p style="text-align:center;">August 2024</p></td>
 </tr>
