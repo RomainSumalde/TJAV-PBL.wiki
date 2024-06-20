@@ -398,7 +398,7 @@ The project Summary Milestone Schedule is presented below. As requirements are m
 </tr>
 <tr>
  <td><p style="text-align:center;"><li>Project Closeout</li></p></td>
- <td colespan="2"><p style="text-align:center;">August 2024</p></td>
+ <td colspan="2"><p style="text-align:center;">August 2024</p></td>
 </tr>
 </table>
 
@@ -453,7 +453,90 @@ The product owner will work closely with the stakeholder to define and prioritiz
 The technical approach for the TJAV PIQS project will be guided by the requirements, objectives, and constraints identified during the Planning phase. The development team will adopt a structured Agile-Scrum methodology, which offers the flexibility to adapt to changing requirements and ensures that the solution is tailor-fit to meet the stakeholder's needs. <br>
 The Agile-Scrum methodology will involve iterative development cycles, known as sprints, allowing the team to deliver incremental improvements and receive continuous feedback from the stakeholders. This approach will facilitate timely adjustments and ensure that the final product aligns closely with the business objectives and user requirements. <br>
 
+= 6. Project Management Plans =
+== 6.1 Stakeholders Management Strategy Plan ==
+=== 6.1.1 Introduction ===
+Effective stakeholder management is crucial for the success of Project Toryo with Client TJAV. This strategy aims to identify, engage, and manage stakeholders, ensuring their needs and expectations are addressed throughout the project lifecycle. By proactively managing stakeholders, we seek to gain their support and minimize any potential conflicts or obstacles. 
 
+=== 6.1.2 Identify Stakeholders ===
+<strong>Employees</strong><br>
+<li> Timothy James Valmonte: Proprietor/Owner </li>
+<li>Ann Kristelle Valmonte: Sales Head  </li>
+<li>James Salomon: Operations Manager  </li>
+<li>Ritchelle Salomon: Billing and Collection Officer  </li>
+<li>Mary Ann Icuspit: Consultant  </li> <br>
+
+<strong>Customers</strong><br>
+<li>Figaro Coffee and Systems Inc.  </li>
+<li>Solgen Inc.  </li>
+<li>G-drive Solutions Inc.  </li>
+<li>Fort Clan Construction Development  </li>
+
+=== 6.1.3 Key Stakeholders ===
+<li> Timothy James Valmonte (Proprietor/Owner): As the owner of the business, Timothy holds significant influence over project decisions and resources. His approval and support are critical for the project's success.  </li>
+<li> Ann Kristelle Valmonte (Sales Head): Ann plays a key role in maintaining client relationships and understanding customer needs. Her input is valuable for aligning project outcomes with client expectations.  </li>
+<li> James Salomon (Operations Manager): James oversees project operations and resource allocation. His involvement ensures the project stays on track and resources are utilized effectively.  </li>
+<li> Ritchelle Salomon (Billing and Collection Officer): Ritchelle handles financial matters related to the project, including invoicing and payment collection. Her cooperation is essential for the timely processing of project finances.  </li>
+<li> Mary Ann Icuspit (Consultant): Mary Ann provides expert guidance and advice on project-related matters. Her insights contribute to informed decision-making and project success.  </li>
+<li> Customers (Figaro Coffee and Systems Inc., Solgen Inc., G-drive Solutions Inc., Fort Clan Construction Development): The satisfaction and feedback of these customers are paramount for the project's reputation and future business opportunities.  </li>
+
+=== 6.1.4	Stakeholder Analysis ===
+<strong> Categorization: </strong> Stakeholders will be categorized based on their level of influence, interest, and impact on the project. This helps prioritize communication and engagement efforts.  <br>
+<strong> Stakeholder Mapping: </stong> Visual representation of stakeholders' relationships and interests to understand their dynamics and potential areas of collaboration or conflict.  <br>
+<strong> Tools and Techniques:</strong> Utilization of tools such as the Power/Interest Grid and Stakeholder Salience Model to assess stakeholders' importance and tailor engagement strategies accordingly.<br>
+By systematically analyzing and engaging stakeholders, we ensure their needs are addressed, expectations are managed, and potential risks are mitigated, ultimately contributing to the success of Project Toryo with Client Tjav.  
+
+== 6.2 Scope Management Plan ==
+
+=== 6.2.1 Introduction ===
+The TJAV Company is presently encountering difficulties regarding data inconsistencies, inefficiencies in manual project quote procedures, and a deficiency in central management for customer and staff relations. In order to resolve these concerns, the company is initiating the creation and execution of "TJAV Project Inquiry and Quotation System." The primary objective of this new system is to optimize service delivery by enhancing client accessibility, streamlining project quoting procedures through automation, and facilitating seamless data management integration throughout the firm. The success of this project depends on the efficient management of its scope, which includes the tasks of clearly defining, regulating, and monitoring the project's scope.  <br>
+This document presents the methodology for managing the scope of "TJAV Project Inquiry and Quotation System." The process commences with the establishment of the project's scope, which involves specifying the objectives, deliverables, and limitations. This part offers a comprehensive comprehension of the project's objectives and the limitations within which it will function. Subsequently, the document outlines the approach for managing the scope, which involves creating a definitive scope baseline and enforcing a change control procedure to handle any deviations from the initial plan. Finally, the method of overseeing the project's scope is examined, with an emphasis on evaluating progress in relation to the established scope baseline and making appropriate modifications to ensure adherence to the plan.  
+
+=== 6.2.2 Scope Management Approach ===
+The scope management technique for "TJAV Project Inquiry and Quotation System" employs a methodical and organized process to ensure the project's goals are achieved with maximum efficiency and effectiveness. The subsequent summary delineates the approach for managing each facet of scope management:  <br>
+<li> The Project Manager, Kathryn Ann Icuspit, will have the main authority and responsibility for managing the scope of the project, working closely with the project sponsor, Engr. Timothy James Valmonte. Collectively, they will guarantee that every element of the project's extent is unambiguously delineated, regulated, and supervised throughout the duration of the project.  </li>
+<li> The project's scope will be defined by developing a precise Scope Statement and a complete Statement of Work (SOW). The documents will explicitly outline the project's deliverables, objectives, and requirements. The project sponsor will evaluate and approve both the Scope Statement and SOW to verify they are in line with the project goals.  </li>
+<li> The project's scope will be assessed and validated through the utilization of work performance measurements and regular assessments of the project's advancement in relation to the established scope baseline. This procedure will facilitate the detection of any divergences from the initial plan and enable prompt corrective measures to be taken through the defined scope change process.  </li>
+<li> The project scope will be managed through a formal scope change process for any proposed modifications. The Project Manager will initiate a scope change request, which will then undergo evaluation and authorization by the project sponsor. Every modification will undergo thorough assessment to guarantee its alignment with the project's objectives and to prevent any negative impact on the project's timeline or resources.  </li>
+<li> The project sponsor will evaluate, accept, and approve the final project deliverables. The Project Manager will have the responsibility of ensuring that all project requirements have been fulfilled and that the deliverables are fully completed and satisfactory. The project will be deemed effectively concluded upon the approval of all deliverables without any additional comments or adjustments being necessary.  </li>
+
+=== 6.2.3 Roles and Responsibilities ===
+<strong>Project Manager </strong>
+<ul>
+<li><strong> Role:</strong> Oversees the implementation of "TJAV Project Inquiry and Quotation System" project.  <li>
+<li><strong>Responsibilities: </strong>
+  <ul>
+    <li> Develops and implements the Scope Management Plan in collaboration with the project team.  </li>
+    <li> Ensures that the project scope aligns with the objectives outlined in the project proposal.  </li>
+    <li> Coordinates with stakeholders to gather requirements and define project scope.  </li>
+    <li> Monitors scope changes and assesses their impact on project objectives, schedule, and budget.  </li>
+  </ul>
+</li>
+</ul> <br>
+
+<strong>Project Team </strong><br>
+&nbsp;<strong> Business Analyst </strong><br>
+<ul>
+<li><strong> Role:</strong> Facilitates requirements gathering and ensures that business needs are accurately captured and translated into the project scope.  <li>
+<li><strong> Responsibilities: </strong>
+  <ul>
+    <li> Works with stakeholders to define and document project requirements.   </li>
+    <li> Develops and maintains the Scope Statement and SOW.   </li>
+    <li> Assists in the validation of project deliverables against requirements.   </li>
+  </ul>
+</li>
+<ul> <br>
+&nbsp;<strong> Front End Developer </strong><br>
+<ul>
+<li><strong> Role:</strong> Designs and implements the user interface of the "TJAV Project Inquiry and Quotation System."  <li>
+<li><strong> Responsibilities: </strong>
+  <ul>
+    <li> Collaborates with the project team to define UI/UX requirements.    </li>
+    <li> Develops the front end of the system according to the defined scope.   </li>
+    <li> Ensures the user interface is user-friendly and meets quality standards.   </li>
+  </ul>
+</li> 
+</ul><br>
 
 == Summary Milestone Schedule ==
 The project Summary Milestone Schedule is presented below. As requirements are more clearly defined this schedule may be modified. Any changes will be communicated through project status meetings by the project manager. 
