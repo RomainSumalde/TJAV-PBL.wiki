@@ -317,7 +317,6 @@ he project’s business objectives are the following: <br>
 <li> Integration with Existing Systems: The new system must seamlessly integrate with TJAV's existing IT infrastructure and software applications. Ensure compatibility and smooth data flow between systems. </li>
 <li> Performance Metrics and Reporting: Include capabilities for tracking and reporting key performance metrics. Provide real-time insights into inquiry handling, quotation generation, and overall system performance to support decision-making. </li>
 </ol>
-<br>
 Additional requirements may be identified and added to the list with the approval of the project sponsor or stakeholders as the project progresses. 
 
 === Constraints ===
