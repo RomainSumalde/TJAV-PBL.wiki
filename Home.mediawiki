@@ -11,7 +11,7 @@
 		<td bgcolor="lightblue"><p style="text-align:center;">EMAIL</p></td>
 	</tr>
 	<tr>
-		<td><p style="text-align:center;">Sir Jose Eugenio L. Quesada</p></td>
+		<td><p style="text-align:center;">Sir Jose Eugenio L. 6Quesada</p></td>
 		<td><p style="text-align:center;">jlquesada@student.apc.edu.ph</p></td>
 	</tr>
 </table>
@@ -845,6 +845,350 @@ Proposed changes to project scope or budget will undergo rigorous review and app
 By integrating cost management into the WBS structure and implementing robust monitoring mechanisms, the TJAV's Project Quotation and Inquiry System project will achieve its objectives within the approved budget, fostering stakeholder satisfaction and project success.  <br>
 
 === 6.3.3 Measuring Project Costs ===
+Within the framework of the Cost Management Plan for the TJAV's Project Quotation and Inquiry System, meticulous measurement of project costs is paramount. This section delineates the methodologies for such measurement and underscores the significance of effective cost management in project success.  <br>
+First, forecasting future project costs is pivotal. The TJAV project team will employ a judicious blend of historical data and expert judgment to forecast forthcoming costs accurately. This forward-looking approach will encompass an evaluation of potential alterations in project scope, schedule, and resource requirements, ensuring an agile response to evolving budgetary needs.  <br>
+Furthermore, diligent cost performance review across work packages or scheduled activities will be undertaken. The team will apply the concepts of Earned Value Management (EVM) to examine data to identify discrepancies between budgeted and actual expenses. The team's ability to proactively handle cost overruns or budget deviations will be strengthened by this analytical effort, supporting the project's financial stability.  <br>
+To measure Earned Value, Schedule Variance (SV), Cost Variance (CV), Schedule Performance Index (SPI), and Cost Performance Index (CPI) are the metrics that will be recorded and reported on. These metrics, akin to a financial compass, will furnish invaluable insights into project progress and fiscal alignment with established benchmarks.  <br>
+Schedule Variance (SV) serves as a litmus test for schedule performance. By juxtaposing Earned Value (EV) against Planned Value (PV), SV offers a snapshot of the project's schedule adherence. A positive SV signals schedule acceleration, while a negative SV suggests schedule slippage.  <br>
+However, cost variance, or CV, shows budget performance. Earned Value (EV) and Actual Costs (AC) are compared, and the difference shows whether the project is exactly on schedule, overbudget, or in between.  <br>
+Progress toward predetermined goals is measured by the Schedule Performance Index (SPI). Calculated as EV divided by PV, SPI values near 1 indicate adherence to the schedule, while values above or below 1 denote ahead-of-schedule or behind-schedule progress, respectively.  <br>
+Lastly, the Cost Performance Index (CPI) gauges the efficiency of cost management efforts. By juxtaposing EV with AC, CPI elucidates whether the project is adhering to budgetary constraints. A CPI greater than 1 signifies cost efficiency, while a CPI below 1 signifies cost overrun.  <br>
+By employing these rigorous measurement methodologies and conducting periodic cost performance reviews, the TJAV's Project Quotation and Inquiry System project will navigate the financial terrain with precision, ensuring project success and stakeholder satisfaction.  <br>
+
+=== 6.3.4 Reporting Format ===
+The cost management report for TJAV follows a monthly format led by the Project Manager, aiming for clear communication among all involved parties, including the project team, stakeholders, and management.  <br>
+The report includes:<br>
+<ul>
+<li> Cost Overview:  <br>
+  A brief overview of the project's finances, covering total project costs, current spending, and expected costs for the project's remainder.  </li>
+<li> Budget Breakdown:  <br>
+A breakdown of the project budget, showing costs for each part of the project and expenses related to resources like labor and equipment.  </li>
+<li> Cost Analysis:  <br>
+A look at the differences between actual project costs and what was budgeted for the month. This part explains why there are differences and what's being done about them.  </li>
+<li> Future Spending Forecast:  <br>
+A guess at what future project costs might be, considering any changes that might happen.  </li>
+<li> Cost Performance Metrics:  <br>
+Simple measures to see how well the project is doing financially, like if it's spending more or less than expected.  </li>
+<li> Risks and Opportunities:  <br>
+A short list of things that could go wrong or right with project costs.  </li>
+<li>Changes to the Budget:  <br>
+A quick overview of any changes to the budget or what the project is doing.  </li>
+<li> Approval and Sign-off:  <br>
+A space for the Project Manager and other important people to agree on the report.  </li>
+</ul>
+
+=== 6.3.5	Cost Variance Response Process ===
+Cost Variance Response Process for TJAV:  <br>
+<ul>
+<li> Identify the Cost Variance:  <br>
+Keep an eye on spending and compare it to the budget. If spending goes over the budget, that's a cost variance.  </li>
+<li> Analyze the Cost Variance:  <br>
+Figure out why spending went over budget. Look at the project plan, break down costs, and talk to the team to find out.  </li>
+<li> Develop Options:  <br>
+Come up with ideas to fix the problem, like adjusting the project plan, changing how resources are used, or finding more money.  </li>
+<li> Evaluate Options:  <br>
+See which ideas will work best. Decide which ones to try and get approval from the boss.  </li>
+<li> Implement Chosen Option:  <br>
+Put the approved plan into action. Change the project plan and move resources around as needed.  </li>
+<li> Monitor Progress:  <br>
+Keep an eye on spending to make sure the plan is working. If not, try more fixes.  </li>
+<li> Communicate Status:  <br>
+Keep everyone updated on what's happening with spending and what fixes are being tried.  </li>
+</ul>
+
+
+=== 6.3.6 Cost Change Control Process ===
+Cost Change Control Process for TJAV:  <br>
+<ul>
+<li> Request for Cost Change:  <br>
+Any proposed changes to the project budget or costs must be submitted in writing using the Cost Change Request Form to the project manager at TJAV.  </li>
+<li> Initial Assessment:  <br>
+The project manager will review the Cost Change Request Form to determine how it might impact TJAV's project budget, schedule, scope, and quality.  </li>
+<li> Analysis of the Cost Change:  <br>
+The project manager, along with the project team at TJAV, will analyze the Cost Change Request to assess its feasibility, potential risks, and anticipated benefits.  </li>
+<li> Cost Change Approval:  <br>
+Following the analysis, the project manager will forward the Cost Change Request and recommendations to the designated authority at TJAV for approval. The decision to approve or reject the change will consider its alignment with TJAV's project goals and constraints.  </li>
+<li> Implementation of the Cost Change:  <br>
+Upon approval, the project manager will initiate the implementation of the Cost Change according to the agreed plan and schedule. This might involve updating project documentation, adjusting the budget, reallocating resources, or modifying project scope or quality at TJAV.  </li>
+<li> Cost Change Monitoring:  <br>
+TJAV's project manager will monitor the Cost Change to ensure adherence to the approved plan and schedule. Regular tracking of costs and schedule performance will be conducted, and any deviations will be addressed promptly.  </li>
+<li> Reporting on the Cost Change:  <br>
+Details regarding the approved Cost Change, analysis, implementation status, and other relevant financial information will be included in the routine project status reports provided to TJAV's management and stakeholders.  </li>
+</ul>
+
+== 6.4 Schedule Management Plan ==
+
+=== 6.4.1 Introduction === 
+In the field of construction and electrical engineering services the efficient management of schedules is not just an advantage but a necessary foundation. TJAV Company, an established player in this sector, understands the importance of managing schedules to navigate operational complexities and promote growth. Introducing "TJAV Project Inquiry and Quotation System" marks a step for the company as it aims to address challenges and strengthen its market position. <br>
+This schedule management strategy is at the core of TJAVs project providing a plan for coordinating activities with accuracy and skill. By outlining processes for schedule creation, resource allocation and risk management this strategy seeks to pave the way for project success. Through following these approaches TJAV aims not to overcome obstacles but also to seize opportunities for innovation and growth in construction and electrical engineering services. <br>
+As TJAV embraces schedule management principles it envisions improved service delivery, streamlined operations and consistent excellence. With "TJAV Project Inquiry and Quotation System" leading the way the company is ready to set industry benchmarks enhance client satisfaction levels and establish itself as a leader, in construction and electrical engineering services. <br>
+
+=== 6.4.2 Schedule Management Approach  ===
+The schedule management strategy for "TJAV Project Inquiry and Quotation System" involves a thorough structure intended to efficiently establish and oversee the project schedule. This approach provides a clear overview of the scheduling tool/format, schedule milestones, and the important roles and duties necessary for the formulation and maintenance of the project schedule. <br>
+<strong>Scheduling Tool/Format </strong><br>
+TJAV will utilize a blend of OpenProject and Jira for the scheduling tool. These platforms provide comprehensive features specifically designed for project management requirements, such as job decomposition, visualization of Gantt charts, task interdependencies, allocation of resources, monitoring of milestones, development of baselines, collaborative communication, and reporting capabilities. By utilizing OpenProject and Jira, a systematic and unified method for managing schedules is achieved, which greatly aids in efficient planning, monitoring, and communication for the whole project duration. <br>
+<strong>Schedule Milestones </strong><br>
+The schedule milestones for "TJAV Project Inquiry and Quotation System" will be determined by identifying the important project deliverables and critical path activities. These milestones function as checkpoints to measure progress, highlight possible obstacles, and guarantee compliance with the project timeline. Some examples of important points in a timetable are project initiation, gathering requirements, developing the system, testing, implementing, and delivering the project. Every significant stage will come with precise requirements for fulfillment, offering distinct standards for evaluating advancement and achievement. <br>
+<strong>Schedule Development Roles and Responsibilities </strong><br>
+Creating a schedule relies on the efforts and clearly defined roles of the project team. The specific positions and their respective duties play a role, in shaping and managing the project timeline. <br>
+<ul>
+<li> The project manager oversees the creation and upkeep of the project schedule working closely with team members, stakeholders and other relevant parties to align project goals, timelines and resource constraints. </li>
+<li> Team members contribute to schedule development by sharing their expertise on task durations, dependencies and resource needs. They actively participate in discussions on task estimation sequencing and scheduling to ensure the accuracy and feasibility of the project plan. </li>
+<li> The project sponsor provides leadership, guidance and strategic vision throughout the project duration. While not directly involved in day-to-day scheduling tasks they offer supervision and support for decisions related to the schedule to ensure alignment with company goals and priorities. </li>
+<li> Project stakeholders play a role, in shaping project schedules through their contributions. They provide valuable input, comments, and validation about project timeframes and milestones. Their participation guarantees that the timetable is in line with their specific needs, expectations, and limitations, promoting openness and responsibility throughout the implementation of the project. </li>
+</ul>
+
+
+=== 6.4.3 Schedule Control  ===
+The schedule control process for "TJAV Project Inquiry and Quotation System" is essential for maintaining the project's schedule integrity and ensuring timely completion of deliverables. This section outlines how the project's schedule will be controlled throughout its lifecycle, including the frequency of updates, schedule reviews, communication strategies, and the roles and responsibilities specific to schedule control. <br>
+<strong> Frequency of Updates and Schedule Reviews: </strong><br>
+The project manager, the scheduling/planning team and the project team will collaborate to keep the project schedule up, to date. Updates will occur weekly or every two weeks depending on how intricate and long the projects. Furthermore, formal schedule reviews will be conducted regularly aligning with the conclusion of each project phase and important milestones. These reviews engage important individuals involved in the project to evaluate the progress of the schedule, recognize possible risks, and make any needed changes to ensure that the timetable remains reliable and in line with the project goals. <br>
+
+<strong> Communication of Schedule and Progress: </strong> <br>
+Stakeholders will get progress updates and schedule information through project management channels, including meetings, emails, and project management software. Furthermore, there will be monthly status meetings held to analyze schedule performance, emphasize accomplishments, resolve issues, and gather input from stakeholders. These sessions function as a forum for transparent communication and cooperation, guaranteeing that all participants are well-informed and actively involved throughout the duration of the project. <br>
+
+<strong>Roles and Responsibilities for Schedule Control: </strong> <br>
+<ul>
+<li> The project manager supervises schedule management operations, guaranteeing that they are in line with project objectives and promoting effective communication among team members and stakeholders. </li>
+<li> The scheduler/planning team is accountable for ensuring the precision and dependability of the project schedule, consistently revising it in accordance with task advancements and alterations in project specifications. </li>
+<li> The project team actively engages in schedule control by offering input on task advancement, recognizing potential schedule hazards, and adhering to timetable obligations. </li>
+<li> Important individuals involved in the project, such as the project sponsor, play a role in managing the project schedule by offering direction, assistance, and input on decisions relating to the timetable. </li>
+</ul>
+TJAV ensures efficient project schedule management and oversight by using these schedule control measures. This facilitates the timely delivery of "TJAV Project Inquiry and Quotation System" while upholding quality standards and satisfying stakeholders 
+
+
+=== 6.4.4 Schedule Changes and Thresholds ===
+The Schedule Management Plan for "TJAV Project Inquiry and Quotation System" includes provisions for managing schedule adjustments and establishing limits for alterations to the project timetable. This segment outlines the procedure for approving schedule modifications and delineates the threshold for significant schedule adjustments. <br>
+
+<strong>Request for Schedule Change </strong> <br>
+The project sponsor will define the schedule parameters within which the project is expected to operate. Any event with the potential to lead to a schedule modification surpassing these boundaries necessitates the submission of a schedule change request for approval. The request will detail the rationale behind the change, its impact on the project schedule, and associated risks. It is the responsibility of the project manager to submit the schedule change request to the project sponsor for evaluation and approval. <br>
+
+<strong> Approval of Schedule Change </strong><br>
+The project sponsor will assess and authorize schedule change requests based on predefined criteria. Factors such as the motive behind the modification, its implications for the project schedule, and associated risks are taken into consideration during this evaluation. Upon approval of the schedule change, the project manager will update the project schedule and disseminate the revisions to the project team, stakeholders, and relevant parties. <br>
+
+<strong> Threshold for Schedule Change </strong> <br>
+For "TJAV Project Inquiry and Quotation System," a change threshold of 10% will be implemented. This implies that any schedule alteration impacting the project schedule by more than 10% necessitates approval from the project sponsor before implementation. Adhering to this threshold ensures that significant schedule adjustments undergo thorough consideration, thereby maintaining project alignment and progress. 
+
+
+=== 6.4.5 Scope Change ===
+The Schedule Management Plan, for the "TJAV Project Inquiry and Quotation System" outlines how scope changes are handled and their effects on the project schedule. This section explains how scope changes are evaluated, and the steps taken to adjust the schedule if needed. <br>
+<strong> Evaluation of Scope Changes </strong> <br>
+When changes are made to the project’s scope it may be necessary to update the project schedule. These changes could involve adding deliverables or requirements that were not originally considered when creating the schedule. When a scope change is proposed it is important for the project manager and team to assess how it will impact the project schedule, resources, and budget. The team will review how these changes affect the schedule, identify any adjustments needed to keep things on track and make modifications. <br>
+
+<strong> Re-establishing the Schedule </strong> <br>
+If it is found that a scope change significantly impacts the project schedule, then the project manager will start updating the baseline. This involves incorporating approved changes into the project schedule and getting approval from the project sponsor. Working closely with the team the manager ensures that all updates are made to keep everyone informed of any adjustments made. <br>
+
+<strong> Approval for Scope Change </strong> <br>
+The project sponsor will. Authorize any changes to the project scope based on criteria that have been established. Factors such as how the changes may affect the project timeline, resources and budget will be taken into account during this assessment. Once the scope change is approved the project manager will update the project schedule obtain approvals and inform both the project team and stakeholders about these modifications. <br>
+By adhering to this approach to managing scope changes TJAV ensures that any adjustments to the project’s scope are thoroughly assessed and smoothly integrated into the project schedule. This process aims to improve project success and satisfaction among stakeholders. <br>
+
+== 6.5 Human Resources Plan ==
+
+=== 6.5.1 Introduction ===
+The purpose of this Human Resources Management Plan is to outline the strategies and approaches for effectively managing the human resources involved in the TJAV Project Inquiry and Quotation System (TJAV PIQS). This plan is essential for ensuring that the project team is well-organized, responsibilities are clearly defined, and resources are appropriately allocated and managed throughout the project lifecycle. By providing a clear structure for human resource management, this plan helps the project manager and team members to work efficiently, align with project objectives, and achieve successful project outcomes. The plan outlines roles and responsibilities, recruitment processes, training initiatives, fostering a positive work environment, and performance evaluations to ensure the success of the TJAV Project Inquiry and Quotation System (TJAV PIQS) with a motivated and skilled team.  
+
+=== 6.5.2 Roles and Responsibilities ===
+In this section, it outlines the roles and duties of every team member and stakeholder, ensuring clear responsibility for specific project areas. The plan also describes the level of authority given to each team member, enabling them to make decisions and distribute project resources. Moreover, it notes the tasks and responsibilities that each team member needs to carry out to achieve their assigned objectives efficiently. It identifies competencies and necessary skills, ensuring that team members have the required abilities to fulfill their project duties. By offering this framework, the human resources management plan promotes effective collaboration, efficient resource allocation, and contributes to the successful completion of the TJAV Project Inquiry and Quotation System.  <br>
+
+<table border="1" width="70%" align="center">
+	<tr>
+		<td bgcolor="lightblue"><p style="text-align:center;">Role</p></td>
+    <td bgcolor="lightblue"><p style="text-align:center;">Authority</p></td>
+		<td bgcolor="lightblue"><p style="text-align:center;">Responsibility</p></td>
+    <td bgcolor="lightblue"><p style="text-align:center;">Competency</p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">Project Manager</p></td>
+		<td><p style="text-align:center;">Has decision-making authority regarding project planning, resource allocation, and issue resolution.</p></td>
+		<td><p style="text-align:center;">Leads project planning, execution, monitoring, and closing activities; coordinates with stakeholders; manages risks and issues.  </p></td>
+		<td><p style="text-align:center;">Project management expertise, leadership, communication, problem-solving, and time management skills.  </p></td>
+  </tr>
+	<tr>
+		<td><p style="text-align:center;">Project Sponsor/Business Owner  </p></td>
+		<td><p style="text-align:center;">Approves major project deliverables and decisions; allocates budget and resources. </p></td>
+		<td><p style="text-align:center;">Sets project vision and objectives; ensures project aligns with organizational strategy; provides support and resources.  </p></td>
+    <td><p style="text-align:center;">Strategic planning, decision-making, financial management, and leadership skills.  </p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">IT Team/Developers (Frontend and Backend) </p></td>
+		<td><p style="text-align:center;">Makes technical decisions regarding development and coding practices.  </p></td>
+		<td><p style="text-align:center;">Responsible for coding, developing, and implementing the system's functionalities.  </p></td>
+    <td><p style="text-align:center;">Proficiency in relevant programming languages, problem-solving, attention to detail, and teamwork skills.</p></td>
+	</tr>
+        <tr>
+		<td><p style="text-align:center;">Documentation Specialist </p></td>
+		<td><p style="text-align:center;">Oversees the creation and approval of documentation deliverables. </p></td>
+		<td><p style="text-align:center;">Prepares project documentation, user manuals, and reports; ensures documentation is up-to-date and accessible.  </p></td>
+    <td><p style="text-align:center;">Technical writing, document management, communication, and organizational skills.</p></td>
+	</tr>
+        <tr>
+		<td><p style="text-align:center;">Quality Assurance Tester  </p></td>
+		<td><p style="text-align:center;">Conducts tests and reports issues; recommends improvements.  </p></td>
+		<td><p style="text-align:center;">Develops test plans and cases, executes tests, identifies and reports defects, verifies fixes. Ensures the system meets quality standards and requirements through rigorous testing.  </p></td>
+    <td><p style="text-align:center;">Knowledge of testing methodologies, attention to detail, analytical skills, and communication.</p></td>
+	</tr>
+</table>
+
+=== 6.5.3 Project Organizational Charts ===
+
+=== 6.5.4 Project Organizational Charts ===
+This section covers various aspects such as the acquisition of human resource requirements, the timeline for resource allocation and release, training for skill gaps, performance review procedures, and the rewards and recognition system implementation.  <br>
+<strong> Resource Acquisition  </strong> <br>
+<ul>
+<li> Plan: Human resources will be acquired through internal staffing and external hiring as needed. The project manager will coordinate with the HR department to identify and recruit the necessary skills.  </li>
+<li> Timeline: Key resources will be acquired at the project initiation phase and retained throughout the project duration. Additional resources will be brought in as needed during peak project activities.  </li>
+</ul>
+
+<strong> Resource Timeline  </strong> <br>
+<ul>
+<li> Plan: Resources will be allocated based on the project schedule, with key milestones dictating resource needs. Resources will be released upon completion of their assigned tasks or project phase.  </li>
+<li> Timeline: Detailed in the project schedule, indicating start and end dates for each resource.  </li>
+</ul>
+
+<strong> Training </strong><br>
+<ul>
+<li>Plan: Training will be provided to address any identified skills gaps. This includes training on the Frappe and ERPNext framework, as well as specific tools and technologies used in the project.  </li>
+<li>Timeline: Initial training sessions will be conducted at project start, with additional training provided as needed during the project.  </li>
+</ul>
+
+<strong> Performance Reviews  </strong> <br>
+<ul>
+<li> Plan: Performance reviews will be conducted periodically to assess individual and team performance. Feedback will be provided to ensure continuous improvement.  </li>
+<li> Timeline: Reviews will be conducted at the end of each major project phase and at project completion.  </li>
+</ul>
+
+<strong> Rewards and Recognition  </strong> <br>
+<ul>
+<li> Plan: A rewards and recognition program will be established to motivate and acknowledge high-performing team members. This may include bonuses, public recognition, and other incentives.  </li>
+<li> Timeline: Rewards will be given at key milestones and project completion based on performance evaluations.  </li>
+</ul>
+
+<strong> Compliance and Safety  </strong> <br>
+<ul>
+<li> Plan: Ensure compliance with all relevant regulations and organizational policies, including health and safety standards.  </li>
+<li> Timeline: Ongoing compliance checks will be integrated into the project timeline, with regular reviews and updates as needed.  </li>
+</ul>
+
+By following these requirements, the Staffing Management section of the human resource plan guarantees that the project is equipped with the correct resources possessing suitable skills. It also offers support for their growth and sets up systems for evaluating performance and acknowledging achievements. This all plays a crucial role in the effective implementation of the TJAV Project Inquiry and Quotation System.  
+
+== 6.6 Change Management Plan ==
+
+=== 6.6.1 Introduction ===
+Change Management is a crucial aspect of project management, ensuring that modifications are thoroughly evaluated and controlled to align with the project's scope and objectives. It involves a systematic approach to handling changes, from their submission to their approval, implementation, and communication to stakeholders. A well-defined Change Management Plan is indispensable for ensuring the success and integrity of any project.   <br>
+n the context of the TJAV Project Inquiry and Quotation System, the Change Management Plan serves as a blueprint for managing changes effectively throughout the project lifecycle. It outlines the procedures for submitting, reviewing, and approving changes, clarifies the roles and responsibilities of stakeholders, and establishes clear communication channels for change-related matters. Adherence to this plan is essential to prevent project scope creep, maintain project alignment with organizational goals, and minimize potential disruptions.  <br>
+This Change Management Plan emphasizes the importance of structured change management to mitigate risks, enhance project transparency, and facilitate informed decision-making throughout the project lifecycle. 
+
+=== 6.6.2 Change Management Approach ===
+The Change Management approach for the TJAV Project Inquiry and Quotation System is designed to ensure that all proposed changes are thoroughly evaluated, reviewed, and agreed upon to facilitate proper implementation and communication to stakeholders. This approach is aimed at maintaining the project's scope integrity while effectively managing changes throughout its lifecycle.  <br>
+The Change Management approach consists of three key areas:  <br>
+<ul>
+<li> Scope and Benefit Assessment: Changes will be evaluated to ensure they align with the project's scope and objectives. Each proposed change will undergo careful scrutiny to determine its potential impact on project deliverables, timelines, and overall objectives. Only changes deemed beneficial and aligned with the project's goals will be considered for approval.  </li>
+<li> Implementation Planning: Once a change is approved, a comprehensive plan will be developed to outline how the change will be implemented. This includes identifying the necessary resources, defining specific tasks and milestones, and establishing timelines for implementation. Clear communication channels will be established to ensure all stakeholders are informed of the implementation plan and any associated impacts.  </li>
+<li> Change Management During Implementation: Throughout the implementation phase, changes will be closely monitored and managed to ensure they are executed according to plan. Any deviations or unforeseen issues will be promptly addressed, and corrective actions will be taken as needed to minimize disruptions and maintain project momentum. Regular progress updates will be provided to stakeholders to keep them informed of the status of change implementation.  </li>
+</ul>
+Change Management During Implementation: Throughout the implementation phase, changes will be closely monitored and managed to ensure they are executed according to plan. Any deviations or unforeseen issues will be promptly addressed, and corrective actions will be taken as needed to minimize disruptions and maintain project momentum. Regular progress updates will be provided to stakeholders to keep them informed of the status of change implementation.  
+
+=== 6.6.3 Definition of Change ===
+In the TJAV Project Inquiry and Quotation System, various types of changes may be requested and considered throughout the project lifecycle. It is essential to define these types of changes to accurately assess their impacts and determine appropriate actions for implementation and communication. The following are the types of changes that may arise:  <br>
+<ol>
+<li><strong> Schedule Changes:</strong> These changes impact on the approved project schedule, potentially altering milestone dates, task durations, or project timelines. Depending on the significance of the impact, schedule changes may require adjustments such as fast tracking, crashing, or re-baselining the schedule to ensure project objectives are met within the designated timeframe.  </li>
+<li><strong> Budget Changes:</strong> Changes in budget affect the approved project budget, necessitating adjustments to financial allocations and resource planning. These changes may involve requesting additional funding, reallocating existing funds, or revising project or management reserves. Any modifications to the budget baseline must be documented and communicated to stakeholders to ensure financial transparency and accountability.  </li>
+<li><strong> Scope Changes:</strong> Changes in project scope are necessary adjustments that impact the project's defined scope of work. These changes may arise due to unforeseen requirements, stakeholder feedback, or evolving project needs. Scope changes may also have implications for budget and schedule, requiring revisions to the Work Breakdown Structure (WBS), project scope statement, and other project documentation as necessary.  </li>
+</ol>
+It is the responsibility of the project manager to ensure that any approved changes are promptly communicated to project stakeholders. Additionally, as changes are approved, the project manager must ensure that the necessary updates are made to project documentation, reflecting the changes in scope, schedule, or budget. These document revisions must be effectively communicated to the project team and stakeholders to maintain alignment and transparency throughout the project lifecycle.  
+
+
+=== 6.6.4 Change Control Board ===
+The Change Control Board (CCB) serves as the approval authority for all proposed change requests related to the TJAV Project Inquiry and Quotation System. The primary purpose of the CCB is to evaluate change requests, assess their impacts on project objectives, and make informed decisions regarding their approval or denial. The composition of the CCB for the TJAV project is outlined below:  <br>
+
+<table border="1" width="70%" align="center">
+	<tr>
+		<td bgcolor="lightblue"><p style="text-align:center;">Name</p></td>
+    <td bgcolor="lightblue"><p style="text-align:center;">Position</p></td>
+		<td bgcolor="lightblue"><p style="text-align:center;">CCB Role</p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">Sir Jose Eugene Quesada</p></td>
+		<td><p style="text-align:center;">Project Adviser </p></td>
+		<td><p style="text-align:center;">CCB Co-Chair </p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">Engr. Timothy James Valmonte </p></td>
+		<td><p style="text-align:center;">Project Client/Sponsor   </p></td>
+		<td><p style="text-align:center;">CCB Co-Chair </p></td>
+	</tr>
+  <tr>
+		<td><p style="text-align:center;">Kathryn Ann Icuspit   </p></td>
+		<td><p style="text-align:center;">Project Manager   </p></td>
+		<td><p style="text-align:center;">CCB Chair </p></td>
+	</tr>
+  <tr>
+		<td><p style="text-align:center;">Danni Raphael Morta  </p></td>
+		<td><p style="text-align:center;">Project Team Member     </p></td>
+		<td><p style="text-align:center;">CCB Member   </p></td>
+	</tr>
+  <tr>
+		<td><p style="text-align:center;">John Rey Nazareno </p></td>
+		<td><p style="text-align:center;">Project Team Member     </p></td>
+		<td><p style="text-align:center;">CCB Member   </p></td>
+	</tr>
+  <tr>
+		<td><p style="text-align:center;">Lerrlyn Neverio </p></td>
+		<td><p style="text-align:center;">Project Team Member    </p></td>
+		<td><p style="text-align:center;">CCB Member   </p></td>
+	</tr>
+  <tr>
+		<td><p style="text-align:center;">Romain Gerard Sumalde  </p></td>
+		<td><p style="text-align:center;">Project Team Member    </p></td>
+		<td><p style="text-align:center;">CCB Member   </p></td>
+	</tr>
+</table>
+
+The CCB convenes regularly, with scheduled meetings to review and deliberate on change requests. As change requests are submitted by the project team or stakeholders, the Project Manager logs them in the change log for documentation and tracking purposes. Subsequently, the CCB gathers to assess each change request's implications on project risk, scope, cost, and schedule. For a change request to be approved, all CCB members must reach a consensus in favor of the proposed change. If additional information or clarification is required for a particular change request, the CCB may defer the decision and request further details from the requester before making a final determination.   <br>
+By adhering to established change management processes overseen by the CCB, the TJAV project aims to maintain control over project scope, budget, and schedule while effectively addressing evolving project requirements and stakeholder needs.  
+
+=== 6.6.5 Roles and Responsibilities ===
+The following are the roles and responsibilities for all change management efforts related to the TJAV Project Inquiry and Quotation System: <br>
+
+<strong> Project Adviser </strong>
+<ul>
+<li> Reviews preliminary risk, cost, schedule, scope analysis of change prior to CCB.  </li>
+<li> Seek clarification from project client, project team, and subject head on any open issues or concerns.  </li>
+<li> Be prepared to address questions regarding any submitted change requests.  </li>
+<li> Provide feedback as necessary on the impact of proposed changes.  </li>
+<li> Participate in CCB  </li>
+</ul>
+
+<strong> Project Client:  </strong>
+<ul>
+<li> Reviews preliminary risk, cost, schedule, scope analysis of change prior to CCB.  </li>
+<li> Seek clarification from project client, project team, and subject head on any open issues or concerns.  </li>
+<li> Be prepared to address questions regarding any submitted change requests.  </li>
+<li> Provide feedback as necessary on the impact of proposed changes.  </li>
+<li> Participate in CCB.  </li>
+</ul>
+
+<strong> Project Manager:    </strong>
+<ul>
+<li> Approve all changes to budget/funding/project scope    </li>
+<li> Reviews all changes to the budget/funding/project scope.  </li>
+<li> Make documentation revisions/edits as necessary for all approved changes.    </li>
+<li> Participate in CCB.  </li>
+</ul>
+
+<strong> Project Team Member:    </strong>
+<ul>
+<li> Receive and log all change requests from project manager.  </li>
+<li> Reviews preliminary risk, cost, schedule, scope analysis of change prior to CCB.   </li>
+<li> Seek clarification from project client, project team, and subject head on any open issues or concerns.    </li>
+<li> Be prepared to address questions regarding any submitted change requests.  </li>
+<li> Provide feedback as necessary on the impact of proposed changes.   </li>
+<li> Participate in CCB.  </li>
+</ul>
+
+=== 6.6.6 Change Control Process  ===
+The Change Control Process for the TJAV Project Inquiry and Quotation System adheres to the organizational standard change management process, ensuring consistency and repeatability in managing project changes. The Project Manager is responsible for overseeing and executing this process for each change request.  <br>
+
 
 
 
