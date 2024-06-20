@@ -1270,6 +1270,11 @@ The following table presents contact information for all persons identified in t
                                       drmorta@student.apc.edu.ph<br>
                                       jmnazareno@student.apc.edu.ph</p></td>
 </tr>
+  	<tr>
+		<td><p style="text-align:center;">Technical Lead  </p></td>
+		<td><p style="text-align:center;">Romain Gerard Sumalde</p></td>
+    <td><p style="text-align:center;">rcsumalde@student.apc.edu.ph</p></td>
+	</tr>
 </table>
 
 
