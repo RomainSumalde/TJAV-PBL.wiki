@@ -320,8 +320,56 @@ he project’s business objectives are the following: <br>
 Additional requirements may be identified and added to the list with the approval of the project sponsor or stakeholders as the project progresses. 
 
 === Constraints ===
+<ol>
+<li> Budget Limitations: The project must be completed within the allocated budget, ensuring all costs are carefully managed and controlled to prevent overruns. </li>
+<li> Timeline Restrictions: The project must adhere to a strict timeline, with key milestones and deliverables completed on schedule to ensure timely implementation and realization of benefits. </li>
+<li> Resource Availability: The project must utilize the available resources, including personnel, technology, and materials, without exceeding capacity or causing undue strain on existing operations. </li>
+<li> Technological Compatibility: The new system must be compatible with TJAV's existing IT infrastructure and software applications to ensure seamless integration and functionality.</li>
+<li> Regulatory Compliance: The project must comply with all relevant industry regulations, data protection laws, and standards to ensure legal and ethical operations. </li>
+<li> Quality Standards: The solution must meet predefined quality standards and performance criteria to ensure it effectively addresses the identified business needs and objectives. </li>
+</ol>
+
+=== Assumpsions ===
+<li> Technical Proficiency: The development team has the technical knowledge and proficiency required to successfully complete the project in accordance with the specifications. </li>
+<li> Clear Requirements: The client has provided clear and concise project requirements, and the development team has a thorough understanding of these requirements. </li>
+<li> Realistic Budget and Timeline: The project budget and timeline are reasonable and realistic considering the scope of work involved. </li>
+<li> Infrastructure Availability: The hardware and software infrastructure required for the development and deployment of the web app is available and can meet the project’s needs. </li>
+<li> Client Commitment: The client is committed to providing timely feedback and approvals during the development process to ensure smooth progress and timely decision-making. </li>
+<li> Stakeholder Support: It is assumed that all key stakeholders, including management, employees, and customers, will support the project and contribute to its success through active participation and collaboration. </li>
+<li> Stable Operational Environment: It is assumed that the operational environment at TJAV will remain stable during the project's implementation, with no major disruptions that could impact progress. </li>
+<li> Agile Project Management: The development team will use an Agile project management approach to ensure effective project execution by providing flexibility and adaptability to changing requirements and conditions. </li>
+<li> Legal and Compliance Obligations: Any project-related legal or compliance obligations are acknowledged, and they will be followed throughout the project's duration. </li>
+<li>Access to Necessary Resources: The project team has access to the necessary resources, tools, and technology required for the project's successful completion. </li>
+
+=== Preliminary Scope Statement ===
+The TJAV Project Inquiry and Quotation System project will encompass the following: <br>
+<li> Designing and developing an integrated online platform for managing customer inquiries and generating formal quotations for construction and electrical engineering services. </li>
+<li> Testing the solution in the environment to ensure reliability, security, and functionality. </li>
+<li> Implementing the solution across TJAV Company without disruption to ongoing operations. </li>
+<li> Managing all project resources, including personnel, hardware, and software, within the project team. </li>
+<li> Conducting necessary testing and quality assurance activities. </li>
+<li> Managing project funding up to the allocated amounts specified in this document. </li>
 
 
+== Risks == 
+The following high-level risks have been identified for the TJAV Project Inquiry and Quotation System: <br>
+
+<ol>
+<li>Technical Risk: There is a risk of encountering technical difficulties during the design, development, and implementation phases of the project, which could lead to delays or disruptions in the project timeline. </li>
+<li> Integration Risk: Integrating the new inquiry and quotation system with existing IT infrastructure and systems may present challenges, potentially resulting in compatibility issues and data inconsistencies. </li>
+<li> Schedule Risk: Delays in project timelines due to unforeseen circumstances, such as technical setbacks, resource constraints, or changes in the scope and other project requirements. </li>
+<li> Data Security Risk: As the system will involve the handling of sensitive customer information and project data, there is a risk of data breaches or security vulnerabilities if adequate security measures are not implemented. </li>
+<li> User Acceptance/Change Management Risk: There is a risk that employees may resist adopting the new system, leading to low user adoption rates and inefficiencies in utilizing the system's functionalities. </li>
+<li> Resource Constraints Risk: Limited availability of resources, including personnel, budget, and time, may pose a risk to the successful completion of the project within the designated timeframe and budget. </li>
+<li> Stakeholder Risk: Lack of engagement or support from the client/key stakeholders may hinder the overall adoption of the system as well as the progress. </li>
+</ol>
+
+== Project Key Deliverables ==
+The following deliverables must be achieved upon the successful completion of the TJAV Project Inquiry and Quotation System Project. Any changes to these deliverables must be approved by the project sponsor: <br>
+<li> Fully deployed web application of the TJAV PIQS. </li>
+<li> Comprehensive and complete technical documentation for the solution. </li>
+<li> Recommendation list for future enhancements for the solution. </li>
+<li> Signed project acceptance/completion document from the project sponsor. </li>
 
 == Executive Summary ==
 PAHIRAM is a comprehensive web-based system designed to address challenges associated with the lending and inventory management of items within Asia Pacific College. The current system suffers from fragmented equipment inventory, disjointed lending processes, and a lack of an integrated penalty 
