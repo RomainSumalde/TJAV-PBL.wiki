@@ -364,7 +364,7 @@ The project Summary Milestone Schedule is presented below. As requirements are m
 <br>
 <table border="1" width="70%" align="center">
  <tr>
-  <td colspan="2" bgcolor="lightblue" align="center"><p style="text-align:center;">Summary Milestone Schedule</p></td>
+  <td colspan="3" bgcolor="lightblue" align="center"><p style="text-align:center;">Summary Milestone Schedule</p></td>
  </tr>
  <tr>
   <td><p style="text-align:center;"><strong>Project Milestone</strong></p></td>
