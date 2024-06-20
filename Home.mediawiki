@@ -398,7 +398,7 @@ The project Summary Milestone Schedule is presented below. As requirements are m
 </tr>
 <tr>
  <td><p style="text-align:center;"><li>Project Closeout</li></p></td>
- <td><p style="text-align:center;">August 2024</p></td>
+ <td colespan="2"><p style="text-align:center;">August 2024</p></td>
 </tr>
 </table>
 
