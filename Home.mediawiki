@@ -1188,6 +1188,88 @@ The following are the roles and responsibilities for all change management effor
 
 === 6.6.6 Change Control Process  ===
 The Change Control Process for the TJAV Project Inquiry and Quotation System adheres to the organizational standard change management process, ensuring consistency and repeatability in managing project changes. The Project Manager is responsible for overseeing and executing this process for each change request.  <br>
+<ol>
+<li> <strong>Initiation</strong> (Any of the CCB): The change management process begins with the submission of a proposed change. Changes may be initiated by project team members, stakeholders, or the Project Manager. The change request is logged and documented for further evaluation.  </li>
+<li> <strong>Evaluation</strong> (Project Adviser, Project Client, Subject Head, Project Team): Upon receipt of the change request, it undergoes evaluation to assess its feasibility, impact, and alignment with project objectives. Factors such as project scope, schedule, budget, and resource availability are analyzed to determine the potential effects of the proposed change.  </li>
+<li> <strong>Review and Approval</strong> (Project Manager): The change request is then reviewed by the Change Control Board (CCB) or relevant stakeholders. This review process may involve discussions, analysis of alternatives, and consideration of potential trade-offs. Based on the findings of the evaluation, the change request is either approved, rejected, or deferred for further analysis.  </li>
+<li> <strong>Implementation</strong> (Project Team): Upon approval, the approved change is implemented according to a predefined plan or procedure. This may involve updating project documentation, modifying deliverables, revising plans, or adjusting processes. Effective communication and coordination are essential during the implementation phase to ensure stakeholders are informed and involved.  </li>
+<li> <strong>Testing and Validation</strong> (Project Team): After implementation, the changes undergo testing and validation to ensure they meet the intended objectives and do not adversely affect other aspects of the project or system. Various types of testing, such as functional testing, integration testing, regression testing, and user acceptance testing, may be conducted.  </li>
+<li> <strong>Documentation and Tracking</strong> (Project Team):  Throughout the change control process, detailed documentation is maintained to capture the history, rationale, and outcomes of each change. This documentation includes change requests, approvals, implementation plans, test results, and any associated updates to project documentation.  </li>
+<li> <strong>Closure and Communication</strong> (Project Manager):  Once a change is successfully implemented and validated, the change control process is formally closed. The outcomes of the change, along with any relevant updates or impacts, are communicated to stakeholders to ensure transparency and alignment with project objectives.  </li>
+</ol>
+
+
+== 6.7 Communications Management Plan ==
+
+=== 6.7.1 Introduction ===
+The Communications Management Plan sets up a framework for sharing information across the project. Effective communication is vital for ensuring that all stakeholders are informed and actively engaged throughout the entire project timeline. The communication requirements and strategies outlined in this plan aim to guarantee the clear, timely, and efficient exchange of information. It recognizes various communication platforms like meetings, emails, phone calls, and web portals, and defines what information to share, how detailed it should be, and which formats to use. The plan also specifies who is responsible for informing different stakeholders of specific information, when and how often formal and informal communications will take place.  <br>
+It is essential to comprehend and record the information requirements of all project participants. It is also essential to outline the resources—such as time, money, and tools—allocated to guarantee efficient communication. The strategy also specifies the required authorization for such connections and sets rules for managing private or sensitive data. In order to maintain a clear and consistent communication flow throughout the project, it also outlines how modifications to communication strategies or methodologies will be monitored and authorized. Important elements of this strategy include outlining an escalation procedure for addressing communication-related problems or concerns, providing standard templates and formats to preserve consistency, and identifying internal or external constraints that could affect project communications. The Communications Management Plan seeks to improve stakeholder participation and support by addressing these factors.  
+
+=== 6.7.2 Communications Management Approach ===
+&nbsp; Effective communication is fundamental to the success of the TJAV Project Inquiry and Quotation System project. Our approach to communications management is designed to ensure that all stakeholders are consistently informed, engaged, and aligned with the project's goals and progress.  <br>
+&nbsp; Firstly, we will establish clear communication channels, utilizing a combination of face-to-face meetings, emails, teleconferences, and project management software to facilitate efficient information exchange. Regular updates, including weekly status reports and monthly progress meetings, will be scheduled to keep stakeholders informed of project milestones, risks, and issues.  <br>
+&nbsp; To maintain clarity and consistency, we will define the level of detail and format for all communications. Formal communications, such as project reports and meeting minutes, will adhere to standardized templates to ensure uniformity. Informal communications, such as emails and team chats, will also follow guidelines to maintain professionalism and relevance.  <br>
+&nbsp; Each project team member will have clearly defined communication responsibilities, ensuring accountability and streamline information flow. Sensitive or confidential information will be communicated through secure channels, with access restricted to authorized personnel only.  <br>
+&nbsp; To address any communication-based conflicts or issues, we will implement an escalation process, allowing for timely resolution and minimizing disruption to the project. Additionally, any changes to the communication plan or process will be managed through a formal change control procedure, ensuring that all adjustments are documented and approved.  <br>
+&nbsp; By adopting this structured communications management approach, we aim to foster a collaborative environment, reduce misunderstandings, and keep all stakeholders engaged and informed throughout the project's lifecycle. This proactive strategy will help us navigate challenges effectively and achieve our project objectives.  <br>
+
+=== 6.7.3 Communications Management Constraints ===
+&nbsp; Communications management for the TJAV Project Inquiry and Quotation System is subject to several constraints that must be carefully considered and adhered to. Firstly, the project must operate within a defined scope, budget, and schedule. Effective communication planning and execution must align with these constraints to ensure resources are used efficiently and project objectives are met on time.  <br>
+&nbsp; Additionally, there are legislative and regulatory requirements that govern how information is shared and stored. Compliance with data protection laws and industry standards is mandatory, necessitating secure communication channels for sensitive or confidential information. Organizational policies also dictate specific protocols for internal and external communications, which must be followed to maintain consistency and professionalism.  <br>
+&nbsp; Technological constraints include the availability and reliability of communication tools and platforms. Ensuring that all team members have access to and are proficient with these tools is crucial for seamless information exchange. Furthermore, the project's communication plan must account for potential technical issues and have contingency measures in place. <br>
+&nbsp; Lastly, the effectiveness of the communication strategy is bound by the skills and availability of the project team and stakeholders. Regular training and clear roles and responsibilities will help mitigate this constraint, ensuring that all parties can participate effectively in the communication process.  <br>
+&nbsp; Understanding and communicating these constraints to all stakeholders is vital. While communication is one of the most important aspects of project management, it must be conducted efficiently within the limits of the project's budget, time, and resources to ensure success.  <br>
+
+=== 6.7.4 Stakeholder Communication Requirements ===
+&nbsp; Effective communication with stakeholders is crucial for the success of the TJAV Project Inquiry and Quotation System. Given that our project involves a diverse group of stakeholders, each with their own interests and levels of influence, it’s important to understand and meet their communication needs. Key stakeholders, such as the project sponsor, management team, and subject matter experts, need regular updates on project progress, risks, and any issues that come up. We'll provide these updates through formal reports and scheduled meetings to ensure everyone is on the same page. Additionally, daily stand-up meetings and project management software will help the team stay coordinated and address issues quickly.  <br>
+&nbsp; Clients and potential customers who will ultimately use the system need to be informed about milestones, delivery timelines, and any changes that might affect them. We'll use emails and direct meetings to keep them engaged and up to date. Regulatory bodies and auditors may also have specific communication needs, especially regarding compliance and data security. We'll ensure they get detailed reports and documentation as needed. To figure out these communication needs, we’ll use methods like stakeholder analysis, interviews, surveys, and workshops. By understanding and addressing these needs, we can keep everyone satisfied and steer the project towards success.  
+
+=== 6.7.5 Roles ===
+<strong>Project Sponsor  </strong>
+&nbsp; The project sponsor is the champion of the project and has authorized the project by signing the project charter.  This person is responsible for the funding of the project and is ultimately responsible for its success.  Since the Project Sponsor is at the executive level communications should be presented in summary format unless the Project Sponsor requests more detailed communications.  <br>
+
+<strong> Project Manager  </strong>
+&nbsp; The Project Manager has overall responsibility for the execution of the project.  The Project Manager manages day to day resources, provides project guidance and monitors and reports on the projects metrics as defined in the Project Management Plan.  As the person responsible for the execution of the project, the Project Manager is the primary communicator for the project distributing information according to this Communications Management Plan.  <br>
+
+<strong> Project Team  </strong>
+&nbsp; The Project Team is comprised of all people who have a role performing work on the project.  The project team needs to have a clear understanding of the work to be completed and the framework in which the project is to be executed.  Since the Project Team is responsible for completing the work for the project, they played a key role in creating the Project Plan including defining its schedule and work packages.  The Project Team requires a detailed level of communication which is achieved through day-to-day interactions with the Project Manager and other team members along with weekly team meetings.  <br>
+
+<strong> Technical Lead  </strong>
+&nbsp; The Technical Lead is a person on the Project Team who is designated to be responsible for ensuring that all technical aspects of the project are addressed and that the project is implemented in a technically sound manner.  The Technical Lead is responsible for all technical designs, overseeing the implementation of the designs and developing as-build documentation.  The Technical Lead requires close communication with the Project Manager and the Project Team.  
+
+
+=== 6.7.6 Team Project Directory ===
+The following table presents contact information for all persons identified in this communications management plan.  The email addresses and phone numbers in this table will be used to communicate with these people.  <br>
+
+<table border="1" width="70%" align="center">
+	<tr>
+		<td bgcolor="lightblue"><p style="text-align:center;">Role</p></td>
+    <td bgcolor="lightblue"><p style="text-align:center;">Name</p></td>
+		<td bgcolor="lightblue"><p style="text-align:center;">Email</p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">Project Sponsor  </p></td>
+		<td><p style="text-align:center;">Engr. Timothy James Valmonte  </p></td>
+		<td><p style="text-align:center;">tim.valmonte@gmail.com</p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">Project Manager</p></td>
+		<td><p style="text-align:center;">Kathryn Ann Icuspit </p></td>
+    <td><p style="text-align:center;">kbicuspit@student.apc.edu.ph</p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">Project Team</p></td>
+		<td><p style="text-align:center;">Kathryn Ann Icuspit<br>
+                                      Romain Gerard Sumalde<br>
+                                      Lerrlyn Neverio <br>
+                                      Danni Raphael Morta  <br>
+                                      John Rey Nazareno </p></td>
+		<td><p style="text-align:center;">kbicuspit@student.apc.edu.ph<br>
+                                      rcsumalde@student.apc.edu.ph<br>
+                                      ldneverio@student.apc.edu.ph<br>
+                                      drmorta@student.apc.edu.ph<br>
+                                      jmnazareno@student.apc.edu.ph</p></td>
+</table>
 
 
 
