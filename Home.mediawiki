@@ -1330,7 +1330,7 @@ This schedule management strategy is at the core of TJAVs project providing a pl
 As TJAV embraces schedule management principles it envisions improved service delivery, streamlined operations and consistent excellence. With "TJAV Project Inquiry and Quotation System" leading the way the company is ready to set industry benchmarks enhance client satisfaction levels and establish itself as a leader, in construction and electrical engineering services.  <br>
 
 == Schedule Management Approach == 
-he schedule management strategy for "TJAV Project Inquiry and Quotation System" involves a thorough structure intended to efficiently establish and oversee the project schedule. This approach provides a clear overview of the scheduling tool/format, schedule milestones, and the important roles and duties necessary for the formulation and maintenance of the project schedule.  <br>
+The schedule management strategy for "TJAV Project Inquiry and Quotation System" involves a thorough structure intended to efficiently establish and oversee the project schedule. This approach provides a clear overview of the scheduling tool/format, schedule milestones, and the important roles and duties necessary for the formulation and maintenance of the project schedule.  <br>
 
 <b> Scheduling Tool/Format </b> <br>
 
@@ -1345,28 +1345,30 @@ The schedule milestones for "TJAV Project Inquiry and Quotation System" will be 
 Creating a schedule relies on the efforts and clearly defined roles of the project team. The specific positions and their respective duties play a role, in shaping and managing the project timeline.
 
 <li>The project manager oversees the creation and upkeep of the project schedule working closely with team members, stakeholders and other relevant parties to align project goals, timelines and resource constraints. </li>
+<li> Team members contribute to schedule development by sharing their expertise on task durations, dependencies and resource needs. They actively participate in discussions on task estimation sequencing and scheduling to ensure the accuracy and feasibility of the project plan. </li>
+<li> The project sponsor provides leadership, guidance and strategic vision throughout the project duration. While not directly involved in day-to-day scheduling tasks they offer supervision and support for decisions related to the schedule to ensure alignment with company goals and priorities. </li>
+<li> Project stakeholders play a role, in shaping project schedules through their contributions. They provide valuable input, comments, and validation about project timeframes and milestones. Their participation guarantees that the timetable is in line with their specific needs, expectations, and limitations, promoting openness and responsibility throughout the implementation of the project. </li>
 
-=== Roles and Responsibilties ===
-The efficacy of the project schedule hinges on collaborative efforts and effective communication within the project team. The responsibilities for schedule development are distributed among several key roles: 
-<br>
-<ol>
-<li> Project Manager  <br> The project manager oversees the development of the project schedule, ensuring its alignment with project objectives. </li>
-<li> Project Team <br> The project team contributes by providing insights into task durations, dependencies, and resource needs </li>
-<li> Project Sponsor <br> The project sponsor offers guidance and support throughout the project lifecycle. </li>
-<li> Project Stakeholders <br> Stakeholders contribute input to the project schedule's development, ensuring alignment with their respective requirements.</li>
-</ol>
 
 == Schedule Control == 
-The schedule control section defines how the project PAHIRAM: A Web-Based Lending System for Asia Pacific College schedule will be managed throughout its duration. This includes the frequency of updates, schedule reviews, communicating the schedule, ensuring that it aligns with the project schedule will be communicated promptly to all stakeholders, including the project sponsor and project stakeholders. 
+The schedule control process for "TJAV Project Inquiry and Quotation System" is essential for maintaining the project's schedule integrity and ensuring timely completion of deliverables. This section outlines how the project's schedule will be controlled throughout its lifecycle, including the frequency of updates, schedule reviews, communication strategies, and the roles and responsibilities specific to schedule control. <br>
 
-=== Roles and Responsibilities ===
-The effectiveness of the project schedule relies heavily on collaborative teamwork and clear communication within the project team. Various roles are tasked with schedule control responsibilities: 
-<ol>
-<li> Project Manager <br> The project manager is responsible for managing the project schedule’s development, ensuring that it aligns with the project objectives and timelines, and managing any changes to the project schedule.  </li>
-<li> Project Team <br> Team members contribute by providing input on task durations, predecessors, and resource needs, ensuring timely task completion.</li>
-<li> Project Sponsor <br> The project sponsor offers guidance and support throughout the project, ensuring project adherence and prompt resolution of any issues. </li>
-<li> Project Stakeholders <br> Stakeholders contribute input to schedule development, ensuring alignment with their requirements and expectations. </li>
-</ol>
+<b> Schedule Development Roles and Responsibilities </b> <br>
+
+The project manager, the scheduling/planning team and the project team will collaborate to keep the project schedule up, to date. Updates will occur weekly or every two weeks depending on how intricate and long the projects. Furthermore, formal schedule reviews will be conducted regularly aligning with the conclusion of each project phase and important milestones. These reviews engage important individuals involved in the project to evaluate the progress of the schedule, recognize possible risks, and make any needed changes to ensure that the timetable remains reliable and in line with the project goals. <br>
+
+<b> Communication of Schedule and Progress: </b> <br>
+
+Stakeholders will get progress updates and schedule information through project management channels, including meetings, emails, and project management software. Furthermore, there will be monthly status meetings held to analyze schedule performance, emphasize accomplishments, resolve issues, and gather input from stakeholders. These sessions function as a forum for transparent communication and cooperation, guaranteeing that all participants are well-informed and actively involved throughout the duration of the project. <br>
+
+<b> Roles and Responsibilities for Schedule Control: </b> <br>
+
+<li> The project manager supervises schedule management operations, guaranteeing that they are in line with project objectives and promoting effective communication among team members and stakeholders. </li>
+<li> The scheduler/planning team is accountable for ensuring the precision and dependability of the project schedule, consistently revising it in accordance with task advancements and alterations in project specifications. </li>
+<li> The project team actively engages in schedule control by offering input on task advancement, recognizing potential schedule hazards, and adhering to timetable obligations. </li>
+<li> Important individuals involved in the project, such as the project sponsor, play a role in managing the project schedule by offering direction, assistance, and input on decisions relating to the timetable. 
+
+TJAV ensures efficient project schedule management and oversight by using these schedule control measures. This facilitates the timely delivery of "TJAV Project Inquiry and Quotation System" while upholding quality standards and satisfying stakeholders 
 
 == Schedule Changes and Thresholds ==
 The section on schedule changes and thresholds within the Schedule Management Plan for the PAHIRAM: A Web-Based Lending System for Asia Pacific College outlines the procedure for managing schedule adjustments and establishes the limits for alterations to the project timetable. This segment details the process for approving schedule modifications and delineates the threshold for significant schedule adjustments. 
