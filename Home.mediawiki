@@ -352,13 +352,6 @@ The following high-level risks have been identified for the TJAV Project Inquiry
 </ol>
 
 == 3.4 Project Key Deliverables ==
-The following deliverables must be achieved upon the successful completion of the TJAV Project Inquiry and Quotation System Project. Any changes to these deliverables must be approved by the project sponsor: <br>
-<li> Fully deployed web application of the TJAV PIQS. </li>
-<li> Comprehensive and complete technical documentation for the solution. </li>
-<li> Recommendation list for future enhancements for the solution. </li>
-<li> Signed project acceptance/completion document from the project sponsor. </li>
-
-== 3.4 Project Key Deliverables ==
 The following deliverables must be achieved upon the successful completion of the TJAV Project Inquiry and Quotation System Project. Any changes to these deliverables must be approved by the project sponsor: 
 *Fully deployed web application of the TJAV PIQS. 
 *Comprehensive and complete technical documentation for the solution. 
