@@ -209,9 +209,9 @@ The development of the Project Quotation System for the TJAV company aligns with
 This alternative analysis aims to analyze and evaluate the possible different alternatives that the TJAV company could choose. These options include doing nothing, hiring more workers that are knowledgeable at making quotations and estimates and using off-the-shelf solutions. The following sections of the alternative analysis will provide a detailed analysis of the given options such as their pros and cons and reason why they were not chosen as a solution for the business.
 
 <b> Doing Nothing or Status Quo  </b>
-Pros: 
+<br>Pros: 
 *A low-cost option or no additional cost option as it will be utilizing its current system to fulfill their operational duties. 
-<br>
+
 Cons: 
 *Lacks the necessary features needed by the company to improve their operations such as a centralized database for their quotations. 
 <br>
@@ -219,10 +219,10 @@ Conclusion of the alternative:
 *It was not chosen as a solution because it does not address the needs, requirements, and objectives of the company. 
 <br>
 Hiring more workers:
-Pros: 
+<br>Pros: 
 *Hiring workers that are knowledgeable at making quotations and estimates can immediately improve the accuracy of the quotations made. 
 *Can tailor quotations based on specific client needs and project requirements which can help save costs and customer satisfaction. 
-<br>
+
 Cons: 
 *The company may become very reliant on individual employees which will lead to disruptions if key employees ever leave the company. 
 *Since the quotations will be done manually, it will be prone to human error which will impact accuracy and consistency. 
@@ -231,10 +231,10 @@ Conclusion of the alternative:
 *It was not chosen as a solution because in the long run it may not be a cost-effective solution to the problem of the company. 
 <br>
 Off-the-shelf solutions 
-Pros: 
+<br>Pros: 
 *Cost-effective than developing a system from scratch. 
 *Reduce time for development and implementation since they are typically ready for deployment already after customizing. 
-<br>
+
 Cons: 
 *Different solutions may have limited customization which may not align with the company’s needs and requirements. 
 *May include recurring cost such as licensing fees or monthly subscription cost which will increase the total cost overtime. 
