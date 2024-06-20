@@ -208,7 +208,7 @@ The development of the Project Quotation System for the TJAV company aligns with
 == 2.5 Alternative Analysis == 
 This alternative analysis aims to analyze and evaluate the possible different alternatives that the TJAV company could choose. These options include doing nothing, hiring more workers that are knowledgeable at making quotations and estimates and using off-the-shelf solutions. The following sections of the alternative analysis will provide a detailed analysis of the given options such as their pros and cons and reason why they were not chosen as a solution for the business.
 
-<b> Doing Nothing or Status Quo  </b>
+<b> Doing Nothing or Status Quo:  </b>
 <br>Pros: 
 *A low-cost option or no additional cost option as it will be utilizing its current system to fulfill their operational duties. 
 
