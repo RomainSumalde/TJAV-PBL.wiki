@@ -64,6 +64,43 @@
 
 
 = Company Profile =
+<table border="1" width="70%" align="center">
+    <tr>
+        <td bgcolor="lightblue"><p style="text-align:center;">Company Name</p></td>
+        <td><p style="text-align:center;">TJAV Electrical Engineering Services</p></td>
+    </tr>
+    <tr>
+        <td  bgcolor="lightblue"><p style="text-align:center;">Company Logo</p></td>
+                    <td><img src="https://github.com/RomainSumalde/TJAV-PBL/blob/main/TJAV%20Logo.png" alt="TJAV Logo"/></td>
+ 
+    </tr>
+    <tr>
+        <td  bgcolor="lightblue"><p style="text-align:center;">Address</p></td>
+        <td><p style="text-align:center;">651 Dau St. Brgy. San Jose Rodriguez Rizal, Philippines </p></td>
+    </tr>
+    <tr>
+        <td  bgcolor="lightblue"><p style="text-align:center;">Contact Number </p></td>
+        <td><p style="text-align:center;">+63910-261-1156</p></td>
+    </tr>
+    <tr>
+        <td  bgcolor="lightblue"><p style="text-align:center;">Line of Business </p></td>
+        <td><p style="text-align:center;">Electrical and Construction Business </p></td>
+    </tr>
+    <tr>
+        <td  bgcolor="lightblue"><p style="text-align:center;">Type of Customers </p></td>
+        <td><p style="text-align:center;">Businesses, Corporations </p></td>
+    </tr>
+    <tr>
+        <td  bgcolor="lightblue"><p style="text-align:center;">Stakeholder </p></td>
+        <td><p style="text-align:center;">Timothy James Valmonte  </p></td>
+    </tr>
+    <tr>
+        <td  bgcolor="lightblue"><p style="text-align:center;">Number of Employees:  </p></td>
+        <td><p style="text-align:center;">Less than 20 (As of June 2024)  </p></td>
+    </tr>
+
+</table>
+
 == Brief Background ==
 TJAV, a growing company offering construction and electrical engineering services, was established in 2020. Specializing in electromechanical services in Metro Manila, the company aims to become a well-known fit-out contractor in the construction sector, building strong relationships with clients through the delivery of high-quality and efficient services. Their services include Generator set Installation (both mechanical and electrical), Design and Civil Works including interior fit-outs, carpentry, tiling, and glass works, as well as Electrical works such as panel board fabrication and electrical roughing installation.  
 
@@ -72,16 +109,16 @@ TJAV is dedicated to providing top-notch service, striving to exceed the highest
 = 𝟏. 𝐁𝐔𝐒𝐈𝐍𝐄𝐒𝐒 𝐂𝐀𝐒𝐄 = 
 
 == Executive Summary == 
-Asia Pacific College is an institution that prioritizes the welfare of its primary stakeholders, the students, particularly those facing financial constraints. Apart from providing various forms of financial assistance, APC consistently lends an extensive inventory of equipment to support student's academic endeavors. However, the institution’s lending operation is hampered by inefficiencies brought by the current non-centralized system that leads to poor borrowing experience.
-	Recognizing the effects of the issues to stakeholders, the proposed web-based application, Pahiram, aims to streamline the equipment inventory, providing a centralized lending system that meets the specific needs and requirements of the stakeholders. Pahiram will link the institution directly to the learners in need by providing access to the valuable assets of APC for a more efficient and seamless borrowing experience. Thus, users will experience a dramatic improvement in borrowing lead time, inventory management, and penalty management.
+TJAV, a provider of electrical and construction services, faces challenges in efficiently managing inquiries and generating accurate project quotations. Manual processes and decentralized data management hinder operational efficiency and customer satisfaction. To overcome these obstacles, TJAV proposes the implementation of the TJAV Project Inquiry and Quotation System (TJAV PIQS), a transformative digital solution designed to modernize and streamline inquiry and quotation management processes. 
+
+The TJAV PIQS project aims to digitize and centralize inquiry handling, cost estimation, and quotation generation processes, enhancing 	 page, quotation generation system, and centralized database management system. 
 === Issues ===
-The proposed system aims to address several problems with the current system of APC with their equipment lending processes. These problems include non-centralized platform for all lending offices, inability to check item availability, non-centralized inventory management among lending offices despite all of them are within APC, long approval process, etc. These issues negatively impact the overall borrowing experience of the stakeholders.
+The TJAV Project Inquiry and Quotation System (TJAV PIQS) project addresses a critical challenge faced by TJAV, a company specializing in electrical and construction services. Currently, TJAV relies on manual processes to handle customer inquiries and generate project quotations, leading to inefficiencies, delays, and potential errors in cost estimation and profitability assessment. These manual methods not only hinder the speed of response to customer inquiries but also limit the company's ability to maintain accurate records and streamline its quotation generation process. Consequently, there is a pressing need to digitize and optimize these key business processes to enhance customer engagement, improve operational efficiency, and ensure profitability. 
 === Anticipated Outcomes ===
-The project anticipates a functional centralized and live web application that can manage, and process borrowing requests from the stakeholders of Asia Pacific College (APC) by the end of year 2024. This web app will be implemented and deployed in the cloud server managed by the Information Technology and Resource Office (ITRO) who will maintain the system. The system should include all necessary functionalities and pages such as employee and admin dashboards, equipment borrowing page, borrowing transaction page, inventory management page, lending management page for employees, etc. 
-	Upon implementation, the borrowers and lending office employees will primarily benefit from the digitalized lending processes. In the perspective of the borrowers, they will be able to borrow through their browsers and manage it simply for instance, making changes to their request or even canceling it altogether. As for the lending office employees, they will be able to manage the inventory through a single platform, manage transactions with ease, automatic forwarding of requests to the office head if the request contains a high value equipment, and lastly, managing penalties are removed from their duties as it is delegated to the Finance and Accounting Department through their separate user interface.
+Implementation of the TJAV PIQS project aims to have a transformative impact on various aspects of TJAV's organizational structure and operations. By digitizing the inquiry and quotation processes, the project will streamline internal workflows, reduce manual effort, and enhance data accuracy. This will enable TJAV to respond to customer inquiries promptly, thereby improving customer satisfaction and retention. Additionally, the centralized database and management system introduced by the project will provide valuable insights into customer preferences and market trends, facilitating informed decision-making and strategic planning. Furthermore, the project will necessitate a shift in employee roles, with the introduction of new responsibilities related to system administration, data management, and customer relationship management. 
 
 === Recommendations ===
-	After careful analysis of the needs and requirements of Asia Pacific College with regards to their manual lending processes, the proponents strongly recommend transforming the processes to digital through Pahiram. This drastic recommendation is well-aligned with the institution’s reputation as an IT-first school. More importantly, it is also well-aligned with the goal of creating a conducive learning environment for learners. 	Pahiram will simplify the borrowing and inventory processes. Specifically, it will serve as a one-stop-shop platform that will allow the stakeholders of APC to access real-time equipment availability, request equipment, and track penalties. Moreover, the application will be accessible through desktop and mobile devices for all stakeholders’ convenience.
+	The TJAV PIQS project involves the migration from manual, paper-based processes to a digital platform powered by the chosen framework. This transition will encompass the adoption of a user-friendly website with integrated inquiry and quotation generation features, supported by a robust database management system. The migration process will involve careful consideration of data migration strategies to ensure seamless transfer of existing customer data and inquiry records to the new system. Additionally, technical requirements such as internet connectivity and data security will be prioritized to guarantee the reliability and performance of the new technology solution. By leveraging modern technology, TJAV aims to enhance its operational capabilities, improve data accessibility, and drive business growth in a competitive market landscape. 
 === Justifications ===
 	Digitalizing the manual and paper processes of APC’s lending operations will significantly increase productivity and efficiency. Implementing Pahiram will also increase the range of the services that the institution can provide, from request submission to penalty settlement which will reduce redundant actions of both borrowers and lending employees.
 	Moreover, this project will showcase APC’s prowess in system digitalization that will complement the existing digital services such as the Rams Portal. Providing services as convenient as possible to its users will ensure that the institution is taking charge with constantly improving processes. Ultimately, it will reflect on the type of environment the institution aims to achieve – a conducive one. 	 
