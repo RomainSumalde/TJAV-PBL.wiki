@@ -256,8 +256,50 @@ This section explores alternative solutions to the organization’s issues with 
 <li><strong>PowerApps</strong> Although PowerApps is also part of the MS Suite, it is not a productivity suite but a low-code platform. Utilizing this would mean that the institution will take advantage of the existing subscription to Microsoft. But, like the productivity suite, it is not scalable and not easily maintainable. Moreover, low-code development requires specialized training to develop a production level application that will be used for years to come.</li>
 
 = 𝟐. 𝗣𝗥𝗢𝗝𝗘𝗖𝗧 𝗖𝗛𝗔𝗥𝗧𝗘𝗥 =
-== Introduction ==
-This charter formally authorizes the PAHIRAM: A Web-Based Equipment Lending System for Asia Pacific College to create a lending system for Asia Pacific College. A project plan will be developed and submitted to Sir Jojo Castillo, the project sponsor, for approval. The project plan will include the following: cost estimate; budget; and provisions for scope, resource, schedule, communications, quality, risk, assumption, and stakeholder management.
+== Project Purpose/Justification ==
+
+=== Business Need ===
+The TJAV Project Inquiry and Quotation System project are driven by several critical business needs and factors: <br>
+
+<ol>
+<li> Organizational Efficiency: Manual processes for handling inquiries and generating quotations result in inefficiencies and errors, impacting TJAV's operational efficiency and customer service. By digitizing these processes, TJAV aims to improve internal workflows, reduce manual effort, and enhance accuracy and consistency in quotation generation. </li>
+<li> Customer Reach: In today's digital age, customers expect convenience and responsiveness from service providers. The absence of an online inquiry platform hinders TJAV's ability to effectively engage with potential clients and respond promptly to inquiries. Implementing the proposed system will align with customer expectations, improving satisfaction and fostering long-term relationships. </li>
+<li> Company Growth: TJAV Company aims to expand its market presence and achieve sustainable growth in the construction and electrical engineering services sector. By investing in digitalization and process automation, TJAV can position itself as an innovative and forward-thinking company, capable of meeting the evolving needs of its clients and capturing new business opportunities. </li>
+<li> Market Demand: The construction and electrical engineering services industry in the Philippines is highly competitive and rapidly evolving. To remain competitive, TJAV Company must adapt to changing market dynamics and customer preferences. Implementing a digital inquiry and quotation system will cater to the increasing demand for streamlined processes and enhanced customer experiences. </li>
+</ol>
+<br>
+
+Intended Effects of the Business Case: <br>
+<li> Cost Savings: By streamlining processes and reducing manual effort, the project aims to achieve cost savings associated with improved operational efficiency. </li>
+<li> Process Improvement: Implementing digital inquiry and quotation processes will result in streamlined workflows, reduced turnaround times, and enhanced accuracy, leading to overall process improvement. </li>
+<li> Enhanced Customer Experience: Providing a user-friendly online platform for inquiries and quotations will enhance customer experience, leading to increased satisfaction and loyalty. </li>
+
+=== Business Objectives ===
+
+he project’s business objectives are the following: <br>
+
+<li> Enhance operational efficiency by digitizing and centralizing the inquiry handling and quotation generation processes to reduce manual effort, minimize errors, and streamline workflows. Achieve a 30% reduction in turnaround time for responding to customer inquiries and generating quotations within the first year of implementation. </li>
+<li> Reach new customers and expand market presence by a user-friendly online platform for potential customers to easily submit inquiries and receive quotations, enhancing TJAV's digital footprint and accessibility. Aim to increase the number of new customer inquiries by 30% within the first year of implementation. </li>
+<li> Achieve a 100% reduction in data redundancy and a 25% improvement in data retrieval speed by developing a centralized database management system for items, services, and employees to ensure data accuracy, consistency, and accessibility thereby enhancing decision-making processes and operational efficiency within the first year of implementation. </li>
+
+== Project Description ==
+
+=== Project Objectives ===
+<li> Digitize Inquiry and Quotation Processes: Develop a system to digitize and centralize the handling of customer inquiries and generation of project quotations, aiming to improve internal workflows and reduce manual effort to enhance accuracy and consistency in the company's operations. </li>
+<li> Launch an Online Inquiry Platform: Increase the number of new customer inquiries and convert these inquiries into clients to grow the company's market presence. </li>
+<li> Implement a Centralized Database Management System: Ensure data accuracy, consistency, and accessibility for items, services, and employees by implementing a centralized database management system. </li>
+<li> Achieve Cost Savings and Profitability: Reduce operational costs and improve profitability through digitalization and process automation. </li>
+
+=== Success Criteria ===
+<ol>
+<li> Operational Efficiency: </li>
+<ul>
+<li> Reduction of turnaround time for inquiries and quotations by 30% within the first year. </li>
+<li> Demonstrable decrease in manual effort and error rates in managing inquiries and quotations.  </li>
+</ul>
+</ol>
+
+
 == Executive Summary ==
 PAHIRAM is a comprehensive web-based system designed to address challenges associated with the lending and inventory management of items within Asia Pacific College. The current system suffers from fragmented equipment inventory, disjointed lending processes, and a lack of an integrated penalty 
 management system. PAHIRAM aims to streamline these processes by establishing a centralized equipment inventory for key offices within the college, simplifying the item borrowing process, and enhancing penalty management for lending offices.
