@@ -48,7 +48,7 @@
 	<tr>
 		<td><p style="text-align:center;">Lerrlyn Neverio</p></td>
 		<td><p style="text-align:center;">Developer</p></td>
-		<td><p style="text-align:center;">@student.apc.edu.ph</p></td>
+		<td><p style="text-align:center;">ldneverio@student.apc.edu.ph</p></td>
 	</tr>
         <tr>
 		<td><p style="text-align:center;">John Rey Nazareno</p></td>
@@ -58,7 +58,7 @@
         <tr>
 		<td><p style="text-align:center;">Danni Raphael Morta</p></td>
 		<td><p style="text-align:center;">Quality Assurance Tester</p></td>
-		<td><p style="text-align:center;">@student.apc.edu.ph</p></td>
+		<td><p style="text-align:center;">drmorta@student.apc.edu.ph</p></td>
 	</tr>
 </table>
 
