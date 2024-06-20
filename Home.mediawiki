@@ -63,7 +63,7 @@
 </table>
 
 
-= Company Profile =
+= 1. Company Profile =
 <table border="1" width="70%" align="center">
     <tr>
         <td bgcolor="lightblue"><p style="text-align:center;">Company Name</p></td>
@@ -120,70 +120,18 @@ Implementation of the TJAV PIQS project aims to have a transformative impact on 
 === 2.1.3 Technology Migration ===
 	The TJAV PIQS project involves the migration from manual, paper-based processes to a digital platform powered by the chosen framework. This transition will encompass the adoption of a user-friendly website with integrated inquiry and quotation generation features, supported by a robust database management system. The migration process will involve careful consideration of data migration strategies to ensure seamless transfer of existing customer data and inquiry records to the new system. Additionally, technical requirements such as internet connectivity and data security will be prioritized to guarantee the reliability and performance of the new technology solution. By leveraging modern technology, TJAV aims to enhance its operational capabilities, improve data accessibility, and drive business growth in a competitive market landscape.  	 
 
-== Business Case Analysis Team ==
-<table border="1" width="70%" align="center">
-	<tr>
-		<td bgcolor="lightblue"><p style="text-align:center;">Role</p></td>
-		<td bgcolor="lightblue"><p style="text-align:center;">Description</p></td>
-		<td bgcolor="lightblue"><p style="text-align:center;">Name</p></td>
-	</tr>
-	<tr>
-		<td><p style="text-align:center;">Product Manager</p></td>
-		<td><p style="text-align:center;">Responsible for overseeing the project and ensuring that it is completed on time.</p></td>
-		<td><p style="text-align:center;">Jonathan Joseph Archog</p></td>
+== 2.2 Project Overview ==
+=== 2.2.1 Project Description === 
+The TJAV Project Inquiry and Quotation System (TJAV PIQS) project aims to revolutionize TJAV's business processes by digitizing and optimizing its inquiry and quotation management workflows. The project entails the development of a user-friendly website equipped with inquiry submission capabilities and an integrated quotation generation system. By leveraging modern technology and a centralized database management system, TJAV PIQS will streamline the process of handling customer inquiries, conducting cost estimations, and generating formal quotations. The primary purpose of the project is to enhance customer engagement, improve operational efficiency, and ensure profitability for TJAV. 
+=== 2.2.2 Goals and Objectives ===
+The goals and objectives of the TJAV PIQS project align closely with TJAV's overarching business objectives. Key goals include: 
+*Digitize and streamline the inquiry and quotation management processes. 
+*Enhance customer engagement through the availability of an online inquiry platform. 
+*Improve operational efficiency by automating cost estimation and quotation generation. 
+*Ensure accuracy and consistency in project costing and profitability assessment. 
+*Establish a centralized database management system to facilitate data access and analysis. 
 
-	</tr>
-	<tr>
-		<td><p style="text-align:center;">Product Owner</p></td>
-		<td><p style="text-align:center;">Responsible for defining and prioritizing the project requirements and ensuring that the final product meets the institution's needs.</p></td>
-		<td><p style="text-align:center;">John Christian Berbon</p></td>
-
-	</tr>
-	<tr>
-		<td><p style="text-align:center;">Scrum Master</p></td>
-		<td><p style="text-align:center;">Responsible for facilitating the agile development process and ensuring that the team is following the Scrum framework.</p></td>
-		<td><p style="text-align:center;">Ashley Joy Pojol</p></td>
-
-	</tr>
-	<tr>
-		<td><p style="text-align:center;">Documentation Manager</p></td>
-		<td><p style="text-align:center;">Responsible for managing the project documentation and ensuring that it is complete and accurate.</p></td>
-		<td><p style="text-align:center;">Jonathan Joseph Archog</p></td>
-
-	</tr>
-	<tr>
-		<td><p style="text-align:center;">Scrum Team Member</p></td>
-		<td><p style="text-align:center;">Responsible for developing the project deliverables and working together with the rest of the team to ensure the success of the project</p></td>
-		<td><p style="text-align:center;">Jonathan Joseph Archog <br> John Christian Berbon</p></td>
-
-	</tr>
-	<tr>
-		<td><p style="text-align:center;">Stakeholder</p></td>
-		<td><p style="text-align:center;">Responsible for providing input on the project's scope, including requirements and expectations. Also responsible for accepting the project deliverables as defined by the project's scope.</p></td>
-		<td><p style="text-align:center;">Sir. Jojo Castillo</p></td>
-
-	</tr>
-	<tr>
-		<td><p style="text-align:center;">Class Adviser</p></td>
-		<td><p style="text-align:center;">Responsible for providing guidance and support to the Project Manager and team. He should ensure that the project aligns with any relevant academic requirements and provide advice on best practices for managing project scope.</p></td>
-		<td><p style="text-align:center;">Sir. Jose Eugenio Quesada </p></td>
-
-	</tr>
-	<tr>
-		<td><p style="text-align:center;">Project Adviser</p></td>
-		<td><p style="text-align:center;">Responsible for providing guidance and support to the Project Manager and team. He should ensure that the project aligns with the overall goals and objectives of the organization and provide advice on best practices for managing project scope.</p></td>
-		<td><p style="text-align:center;">Sir. Jayvee Cabardo </p></td>
-
-	</tr>
-</table>
-
-== Problem Definition ==
-=== Problem Statement === 
-Access to appropriate equipment is essential in molding academic performance and establishing a conducive learning environment. However, the lending processes at APC suffer from several challenges that hinder the smooth functioning of equipment lending and hamper the institution’s objective of equitably distributing borrowable resources to aid the students’ academic endeavors. Thus, the project seeks to solve the fragmented equipment inventory that led to disjointed record keeping for the lending offices, non-uniform borrowing procedure, and lastly, the absence of an integrated penalty management system. 
-=== Organizational Impact ===
-The proposed system will drastically affect the organization’s lending operations from the ground up. Starting from inventory management, the institution will be provided role-based access to ensure an organized record of equipment. To ease the friction of transferring from the existing processes onto the proposed system, existing item identification generated by the Purchasing and Logistics Office will be utilized. 
-	As for the lending operations itself, offices will no longer have to rely on manual tracking of borrowed items as it will be available through Pahiram in real time. Students will no longer have to acquire written consent from endorsers such as their subject professors as they will be able to tag them through the borrowing form. Endorsers can approve it in real time as it appears on their interface. More importantly, lending offices will be able to manage borrowing requests as easily as the first two actors.
-	The roles present in the proposed system is based on the proponents’ analysis of the client’s requirements. Lending office heads will be delegated as the Supervisor. Employees managing the borrow requests are assigned as Lending Managers. Inventory personnel such as from the Purchasing and Logistics Office are assigned as the Inventory Manager but the PLO itself also has their own Supervisor which has different permissions from the lending office’s Supervisor. Endorsers are the institution’s personnel that will serve as the first approver of a borrowing request. Lastly, the Borrowers where every stakeholder of the institution, are assigned to by default as all of them are allowed to borrow. 
+These objectives will be achieved through the development and implementation of a comprehensive online platform tailored to TJAV's specific business needs. 
 
 === Technology Migration === 
 A robust database design is at the heart of the technology migration aspect of the proposed system. The proponents have considered the data that are being stored by every lending office and the PLO and incorporated them to the entity relationship diagram. The actual migration will be catered for by Pahiram. The proponents will develop an interface that will accept the existing excel files of the PLO which will begin the migration process. Thus, migrating the data from the legacy process will be as frictionless as possible. 
