@@ -1269,6 +1269,7 @@ The following table presents contact information for all persons identified in t
                                       ldneverio@student.apc.edu.ph<br>
                                       drmorta@student.apc.edu.ph<br>
                                       jmnazareno@student.apc.edu.ph</p></td>
+</tr>
 </table>
 
 
