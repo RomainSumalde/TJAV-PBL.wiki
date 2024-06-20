@@ -133,18 +133,63 @@ The goals and objectives of the TJAV PIQS project align closely with TJAV's over
 
 These objectives will be achieved through the development and implementation of a comprehensive online platform tailored to TJAV's specific business needs. 
 
-=== Technology Migration === 
-A robust database design is at the heart of the technology migration aspect of the proposed system. The proponents have considered the data that are being stored by every lending office and the PLO and incorporated them to the entity relationship diagram. The actual migration will be catered for by Pahiram. The proponents will develop an interface that will accept the existing excel files of the PLO which will begin the migration process. Thus, migrating the data from the legacy process will be as frictionless as possible. 
+=== 2.2.3 Project Performance === 
+Performance criteria for the TJAV PIQS project will be evaluated based on several key metrics, including: 
+1. Efficiency of the inquiry handling process, measured by response time and customer satisfaction ratings. 
+2. Accuracy of cost estimations and profitability assessments, gauged by the consistency of quotations and profit margins. 
+3. User adoption and engagement with the online platform, assessed through website traffic, inquiry submission rates, and user feedback. 
 
-== Project Overview ==
-=== Project Description ===
-The current manual lending process of APC is plagued by inefficiency and redundancy. Thus, the proponents have proposed to develop Pahiram, web-based equipment lending application that will solve the issues.  Through digitalizing the manual processes such as the current record-keeping method, the project will alleviate the stakeholders’ difficulty in approaching the institution’s noble program.
-=== Goals and Objectives ===
-The project aims to develop Pahiram, a centralized lending system, to streamline the disjointed equipment lending operations at APC for a more efficient and seamless borrowing experience. The implementation of Pahiram will aid the institution in its goal of equitable distribution of borrowable resources to support the academic endeavors of APC students. 
-	The proponents have identified specific objectives to achieve, which include the following: 
-<li>To establish a centralized equipment inventory that streamlines equipment record- keeping by fifty percent (50%) from six (6) steps down to only three (3), ensuring efficient record-keeping and resource oversight.</li>
-<li>To simplify the equipment borrowing process by implementing a unified interface to reduce the lending steps. The walk-in borrowers of sports equipment from the BMO will experience a ten percent (10%) improvement from nine (9) steps to eight (8) while for audio and visual equipment from the same office will have a twenty percent (20%) reduction from twelve (12) steps to ten (10). On the other hand, both ESLO and ITRO will have a ten percent (10%) improvement from ten (10) steps to only nine (9).</li>
-<li>To improve penalty management of the lending offices by establishing an efficient process, reducing the steps from penalty calculation to penalty settlement by thirty-three percent (33%) from six (6) steps to four (4).</li>
+These performance indicators will serve as benchmarks for assessing the success of the project and its impact on TJAV's business operations.  
+
+=== 2.2.4 Project Assumptions ===
+Preliminary assumptions for the TJAV PIQS project include: 
+1. Availability of necessary resources, including personnel, technology infrastructure, and budgetary allocations. 
+2. Timely cooperation and collaboration from stakeholders, including employees, customers, and project team members. 
+3. Adherence to project timelines and milestones outlined in the project plan. 
+4. Compatibility and scalability of the chosen technology solutions, including the Frappe framework and ERPNext integration. 
+5. Compliance with relevant regulatory requirements and industry standards governing data privacy and security. 
+=== 2.2.5 Project Constraints ===
+Initial constraints for the TJAV PIQS project include: 
+1. Time constraints may impact the pace of project execution and the ability to meet aggressive deadlines.  
+2. Technical dependencies, such as internet connectivity and server stability, may pose challenges during system development and deployment. 
+3. Organizational change management considerations, including user training and adoption, may require additional resources and support. 
+4. Potential resistance to change from employees accustomed to existing manual processes may hinder project acceptance and implementation. 
+=== 2.2.6 Major Project Milestones ===
+Key milestones for the TJAV PIQS project are the following: 
+<table border="1" width="70%" align="center">
+	<tr>
+		<td bgcolor="lightblue"><p style="text-align:center;">Milestones</p></td>
+		<td bgcolor="lightblue"><p style="text-align:center;">Details</p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">Milestone 1 – Initiation (June 2023) </p></td>
+		<td><p style="text-align:center;">The project team will engage in activities to conceptualize the system and assess its feasibility. Key deliverables include defining the product vision, creating a product roadmap, defining the scope, objectives, problem statement, eliciting user stories, and devising a release plan.</p></td>
+	</tr>
+        <tr>
+		<td><p style="text-align:center;">Milestone 2 – Planning (November 2023) </p></td>
+		<td><p style="text-align:center;">The project team conducted detailed systems analysis and design activities to define the system's architecture, functionalities, and interactions. Diagrams  
+
+such as use case diagrams, entity-relationship diagrams, sequence diagrams were developed to illustrate system components and workflows. Comprehensive documentation,  
+
+including test cases, vision and scope, software requirements specification, quality plan, contingency plan, and risk management plan, is to be prepared. </p></td>
+	</tr>
+         <tr>
+		<td><p style="text-align:center;">Milestone 3 – Execution (February 2024) </p></td>
+		<td><p style="text-align:center;">The phase focuses on practical application of systems development principles to build the actual system prototype. Utilizing the Frappe framework, the team is to iteratively develop the system, following agile methodologies such as sprints, progress reports, and scrum meetings. 
+
+The goal is to complete the use cases ensuring the system both front-end and back-end is fully working.  </p></td>
+	</tr>
+  <tr>
+		<td><p style="text-align:center;">Milestone 4 – Monitoring (June 2024) </p></td>
+		<td><p style="text-align:center;">This phase includes monitoring, documenting project progress and milestones. Project Manager is tasked to spearhead the project team for project progress, resource utilization, issue resolution and testing and quality assurance for the project.   </p></td>
+	</tr>
+  <tr>
+		<td><p style="text-align:center;">Milestone 5 – Closeout (November 2024) </p></td>
+		<td><p style="text-align:center;">The team has accomplished finalizing and delivering all project documentation. They have obtained formal acceptance from the project sponsor. The team has accomplished archiving all necessary project files. 
+
+All the handover project deliverables have been received by the project sponsor.  </p></td>
+	</tr>
+</table>
 === Project Performance === 
 The success of Pahiram for APC’s lending operations will be measured based on the following performance indicators: 
 <li><strong>Reduced Borrowing Steps:</strong> The application will be considered as successful if it reduced the steps for the borrowers to transact with the lending offices starting from the borrow request submission up to returning the borrowed items. </li>
