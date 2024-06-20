@@ -106,22 +106,19 @@ TJAV, a growing company offering construction and electrical engineering service
 
 TJAV is dedicated to providing top-notch service, striving to exceed the highest industry standards. The construction and engineering services sector in the Philippines remains vibrant and competitive. 
 
-= 𝟏. 𝐁𝐔𝐒𝐈𝐍𝐄𝐒𝐒 𝐂𝐀𝐒𝐄 = 
+= 2. 𝐁𝐔𝐒𝐈𝐍𝐄𝐒𝐒 𝐂𝐀𝐒𝐄 = 
 
-== Executive Summary == 
+== 2.1 Executive Summary == 
 TJAV, a provider of electrical and construction services, faces challenges in efficiently managing inquiries and generating accurate project quotations. Manual processes and decentralized data management hinder operational efficiency and customer satisfaction. To overcome these obstacles, TJAV proposes the implementation of the TJAV Project Inquiry and Quotation System (TJAV PIQS), a transformative digital solution designed to modernize and streamline inquiry and quotation management processes. 
 
 The TJAV PIQS project aims to digitize and centralize inquiry handling, cost estimation, and quotation generation processes, enhancing 	 page, quotation generation system, and centralized database management system. 
-=== Issues ===
+=== 2.1.1 Problem Statement ===
 The TJAV Project Inquiry and Quotation System (TJAV PIQS) project addresses a critical challenge faced by TJAV, a company specializing in electrical and construction services. Currently, TJAV relies on manual processes to handle customer inquiries and generate project quotations, leading to inefficiencies, delays, and potential errors in cost estimation and profitability assessment. These manual methods not only hinder the speed of response to customer inquiries but also limit the company's ability to maintain accurate records and streamline its quotation generation process. Consequently, there is a pressing need to digitize and optimize these key business processes to enhance customer engagement, improve operational efficiency, and ensure profitability. 
-=== Anticipated Outcomes ===
+=== 2.1.2 Organizational Impact ===
 Implementation of the TJAV PIQS project aims to have a transformative impact on various aspects of TJAV's organizational structure and operations. By digitizing the inquiry and quotation processes, the project will streamline internal workflows, reduce manual effort, and enhance data accuracy. This will enable TJAV to respond to customer inquiries promptly, thereby improving customer satisfaction and retention. Additionally, the centralized database and management system introduced by the project will provide valuable insights into customer preferences and market trends, facilitating informed decision-making and strategic planning. Furthermore, the project will necessitate a shift in employee roles, with the introduction of new responsibilities related to system administration, data management, and customer relationship management. 
 
-=== Recommendations ===
-	The TJAV PIQS project involves the migration from manual, paper-based processes to a digital platform powered by the chosen framework. This transition will encompass the adoption of a user-friendly website with integrated inquiry and quotation generation features, supported by a robust database management system. The migration process will involve careful consideration of data migration strategies to ensure seamless transfer of existing customer data and inquiry records to the new system. Additionally, technical requirements such as internet connectivity and data security will be prioritized to guarantee the reliability and performance of the new technology solution. By leveraging modern technology, TJAV aims to enhance its operational capabilities, improve data accessibility, and drive business growth in a competitive market landscape. 
-=== Justifications ===
-	Digitalizing the manual and paper processes of APC’s lending operations will significantly increase productivity and efficiency. Implementing Pahiram will also increase the range of the services that the institution can provide, from request submission to penalty settlement which will reduce redundant actions of both borrowers and lending employees.
-	Moreover, this project will showcase APC’s prowess in system digitalization that will complement the existing digital services such as the Rams Portal. Providing services as convenient as possible to its users will ensure that the institution is taking charge with constantly improving processes. Ultimately, it will reflect on the type of environment the institution aims to achieve – a conducive one. 	 
+=== 2.1.3 Technology Migration ===
+	The TJAV PIQS project involves the migration from manual, paper-based processes to a digital platform powered by the chosen framework. This transition will encompass the adoption of a user-friendly website with integrated inquiry and quotation generation features, supported by a robust database management system. The migration process will involve careful consideration of data migration strategies to ensure seamless transfer of existing customer data and inquiry records to the new system. Additionally, technical requirements such as internet connectivity and data security will be prioritized to guarantee the reliability and performance of the new technology solution. By leveraging modern technology, TJAV aims to enhance its operational capabilities, improve data accessibility, and drive business growth in a competitive market landscape.  	 
 
 == Business Case Analysis Team ==
 <table border="1" width="70%" align="center">
