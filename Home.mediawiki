@@ -368,44 +368,44 @@ The following deliverables must be achieved upon the successful completion of th
 == 3.5 Summary Milestone Schedule ==  
 The project Summary Milestone Schedule is presented below. As requirements are more clearly defined this schedule may be modified. Any changes will be communicated through project status meetings by the project manager. 
 <br>
-<table border="1" height="70%" align="center">
- <tr>
-  <td colspan="3" bgcolor="lightblue" align="center"><p style="text-align:center;">Summary Milestone Schedule</p></td>
- </tr>
- <tr>
-  <td><p style="text-align:center;"><strong>Project Milestone</strong></p></td>
-  <td><p style="text-align:center;"><strong>Target Date</strong></p></td>
-  <td><p style="text-align:center;"><strong>Finish Date</strong></p></td>
- </tr>
-<tr>
- <td><p style="text-align:center;"><li>Project Initiation</li></p></td>
- <td><p style="text-align:center;">May 2023</p></td>
- <td><p style="text-align:center;">June 2023</p></td>
-</tr>
-<tr>
- <td><p style="text-align:center;"><li>Project Planning</li></p></td>
- <td><p style="text-align:center;">August 2023</p></td>
- <td><p style="text-align:center;">November 2023</p></td>
-</tr>
-<tr>
- <td><p style="text-align:center;"><li>Project Execution</li></p></td>
- <td><p style="text-align:center;">November 2023</p></td>
- <td><p style="text-align:center;">February 2024</p></td>
-</tr>
-<tr>
- <td><p style="text-align:center;"><li>Project Monitoring and Control</li></p></td>
- <td><p style="text-align:center;">March 2024</p></td>
- <td><p style="text-align:center;">May 2024</p></td>
-</tr>
-<tr>
- <td><p style="text-align:center;"><li>Project Closeout</li></p></td>
- <td><p style="text-align:center;">June 2024</p></td>
- <td><p style="text-align:center;">August 2024</p></td>
-</tr>
-<tr>
- <td><p style="text-align:center;"><li>Project Closeout</li></p></td>
- <td colspan="2"><p style="text-align:center;">August 2024</p></td>
-</tr>
+<table border="1" width="70%" align="center">
+  <tr>
+    <td colspan="3" bgcolor="lightblue" align="center"><strong>Summary Milestone Schedule</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Project Milestone</strong></td>
+    <td align="center"><strong>Target Date</strong></td>
+    <td align="center"><strong>Finish Date</strong></td>
+  </tr>
+  <tr>
+    <td align="center">Project Initiation</td>
+    <td align="center">May 2023</td>
+    <td align="center">June 2023</td>
+  </tr>
+  <tr>
+    <td align="center">Project Planning</td>
+    <td align="center">August 2023</td>
+    <td align="center">November 2023</td>
+  </tr>
+  <tr>
+    <td align="center">Project Execution</td>
+    <td align="center">November 2023</td>
+    <td align="center">February 2024</td>
+  </tr>
+  <tr>
+    <td align="center">Project Monitoring and Control</td>
+    <td align="center">March 2024</td>
+    <td align="center">May 2024</td>
+  </tr>
+  <tr>
+    <td align="center">Project Closeout</td>
+    <td align="center">June 2024</td>
+    <td align="center">August 2024</td>
+  </tr>
+  <tr>
+    <td align="center">Project Closeout</td>
+    <td colspan="2" align="center">August 2024</td>
+  </tr>
 </table>
 
 == 3.6 Budget Summary == 
