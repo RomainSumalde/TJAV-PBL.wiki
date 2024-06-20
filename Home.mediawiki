@@ -503,7 +503,7 @@ The scope management technique for "TJAV Project Inquiry and Quotation System" e
 === 6.2.3 Roles and Responsibilities ===
 <strong>Project Manager </strong>
 <ul>
-<li><strong> Role:</strong> Oversees the implementation of "TJAV Project Inquiry and Quotation System" project.  <li>
+<li><strong> Role:</strong> Oversees the implementation of "TJAV Project Inquiry and Quotation System" project.  </li>
 <li><strong>Responsibilities: </strong>
   <ul>
     <li> Develops and implements the Scope Management Plan in collaboration with the project team.  </li>
@@ -517,7 +517,7 @@ The scope management technique for "TJAV Project Inquiry and Quotation System" e
 <strong>Project Team </strong><br>
 &nbsp;<strong> Business Analyst </strong><br>
 <ul>
-<li><strong> Role:</strong> Facilitates requirements gathering and ensures that business needs are accurately captured and translated into the project scope.  <li>
+<li><strong> Role:</strong> Facilitates requirements gathering and ensures that business needs are accurately captured and translated into the project scope.  </li>
 <li><strong> Responsibilities: </strong>
   <ul>
     <li> Works with stakeholders to define and document project requirements.   </li>
@@ -525,7 +525,8 @@ The scope management technique for "TJAV Project Inquiry and Quotation System" e
     <li> Assists in the validation of project deliverables against requirements.   </li>
   </ul>
 </li>
-<ul> <br>
+</ul> <br>
+
 &nbsp;<strong> Front End Developer </strong><br>
 <ul>
 <li><strong> Role:</strong> Designs and implements the user interface of the "TJAV Project Inquiry and Quotation System."  <li>
