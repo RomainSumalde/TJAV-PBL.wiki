@@ -1366,7 +1366,7 @@ Stakeholders will get progress updates and schedule information through project 
 <li> The project manager supervises schedule management operations, guaranteeing that they are in line with project objectives and promoting effective communication among team members and stakeholders. </li>
 <li> The scheduler/planning team is accountable for ensuring the precision and dependability of the project schedule, consistently revising it in accordance with task advancements and alterations in project specifications. </li>
 <li> The project team actively engages in schedule control by offering input on task advancement, recognizing potential schedule hazards, and adhering to timetable obligations. </li>
-<li> Important individuals involved in the project, such as the project sponsor, play a role in managing the project schedule by offering direction, assistance, and input on decisions relating to the timetable. 
+<li> Important individuals involved in the project, such as the project sponsor, play a role in managing the project schedule by offering direction, assistance, and input on decisions relating to the timetable. </li>
 
 TJAV ensures efficient project schedule management and oversight by using these schedule control measures. This facilitates the timely delivery of "TJAV Project Inquiry and Quotation System" while upholding quality standards and satisfying stakeholders 
 
